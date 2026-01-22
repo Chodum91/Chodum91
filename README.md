@@ -1,4 +1,13 @@
+|{•}
+|{•}    https://docs.google.com/videos/d/1uBXUtazFJXKjrH2QkrixcwHWl9nzn5WSTcSaUVa_554/edit?scene=id.p#scene=id.p - 1{
+"debug_videoId": "1N166xfs8dNPD8qjZMNyzEIaOteuO4kP7",
+"debug_playbackQuality": "unknown",
+"debug_date": "Sat Dec 13 2025 06:29:54 GMT-0400 (Atlantic Standard Time)",
+{•}                                                                                                         {•}origin": 
+{•}                                                       //https://www.facebook.com/share/r/16WcLbaj2N/https://www.facebook.com/share/r/16WcLbaj2N/https://www.facebook.com/share/r/16WcLbaj2N
 
+/https://docs.google.com/videos/d/1uBXUtazFJXKjrH2QkrixcwHWl9nzn5WSTcSaUVa_554/play
+      {•}                                                      |{•}
 - @Chodum91_[[Chodum91](https://youtu.be/oh8zcbC_Dcw)-patch-6](https://chodum91.blogspot.com/2023/06/google-content.html?spref=fb&fbclid=IwAR0C7UitXgnHidGEBPftLjYbrkOz_3-_byKjEBT9Iu9FZgD9BumnxrSlKT4)-[ ]-- (https://github.com/jducoeur/OPCompiler/blob/master/names.conf.proposed
 - http://getpocket.com/@050A8g3cdu224Tu07ep7851p0gTKd039876xOuo186Va83V7dS9e1b88iaMdc679?src=navbar https://podcasts.apple.com/ca/podcast/this-week-in-startups/id315114957
 -  https://newbrun506.blogspot.com/?m=1 https://podcasts.apple.com/ca/podcast/this-week-in-startups/id315114957
