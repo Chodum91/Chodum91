@@ -1,4 +1,10 @@
-|{•}
+|{•}<!DOCTYPE html>
+<html>
+  <head>
+    <title>Embed Pin</title>
+    <!--!>handle Unicode correctly -->
+    <meta charset="UTF-8" />
+    <!-- !> including 
 |{•}    https://docs.google.com/videos/d/1uBXUtazFJXKjrH2QkrixcwHWl9nzn5WSTcSaUVa_554/edit?scene=id.p#scene=id.p - 1{
 "debug_videoId": "1N166xfs8dNPD8qjZMNyzEIaOteuO4kP7",
 "debug_playbackQuality": "unknown",
@@ -7,7 +13,13 @@
 {•}                                                       //https://www.facebook.com/share/r/16WcLbaj2N/https://www.facebook.com/share/r/16WcLbaj2N/https://www.facebook.com/share/r/16WcLbaj2N
 
 /https://docs.google.com/videos/d/1uBXUtazFJXKjrH2QkrixcwHWl9nzn5WSTcSaUVa_554/play
-      {•}                                                      |{•}
+      {•}<!DOCTYPE html>
+<html>
+  <head>
+    <title>Embed Pin</title>
+    <!--!>handle Unicode correctly -->
+    <meta charset="UTF-8" />
+    <!-- !> including                                                       |{•}
 - @Chodum91_[[Chodum91](https://youtu.be/oh8zcbC_Dcw)-patch-6](https://chodum91.blogspot.com/2023/06/google-content.html?spref=fb&fbclid=IwAR0C7UitXgnHidGEBPftLjYbrkOz_3-_byKjEBT9Iu9FZgD9BumnxrSlKT4)-[ ]-- (https://github.com/jducoeur/OPCompiler/blob/master/names.conf.proposed
 - http://getpocket.com/@050A8g3cdu224Tu07ep7851p0gTKd039876xOuo186Va83V7dS9e1b88iaMdc679?src=navbar https://podcasts.apple.com/ca/podcast/this-week-in-startups/id315114957
 -  https://newbrun506.blogspot.com/?m=1 https://podcasts.apple.com/ca/podcast/this-week-in-startups/id315114957
@@ -42,16 +54,20 @@ At June 30, 2023 at 2:51 PM , Blogger Baby Papalegba said...
 https://chodum91.blogspot.com/2023/06/google-content.html?spref=fb&fbclid=IwAR0L0BwQRtAkf6_ot8HPmUZzr0mGDl0TVNxEw3Nv8w7bDVAnS8NO1HJexnQ
 
  
-Post a Comment
-
-Subscribe to Post Comments [Atom]
+[<!DOCTYPE html>
+<html>
+  <head>
+    <title>Embed Pin</title>
+    <!--!>handle Unicode correctly -->
+    <meta charset="UTF-8" />
+    <!-- !> including Atom]
 
 << Home
 
 About Me
-My Photo
+=>>
 Name:
-Baby Papalegba
+=>>
 Location:
 Ottawa, Ontario , Canada
 View my complete profile
@@ -60,7 +76,13 @@ Previous Posts
 Powered by Blogger
 
 Subscribe to
-Posts [Atom]
+Posts [<!DOCTYPE html>
+<html>
+  <head>
+    <title>Embed Pin</title>
+    <!--!>handle Unicode correctly -->
+    <meta charset="UTF-8" />
+    <!-- !> including Atom]
 
  )Chodum91-patch-6 ...https://embed.tumblr.com/embed/post/t:iPRP096YDH4tAP9ETV9_tg/720127509506736128/v2https://www.tumblr.com/darkdose-75/719933067816534016/245040906-ea6c92a1-4c9f-43b1-a4c0-bce44758b0bejpg?source=share
 -[<!DOCTYPE html>[Chodum91-patch-6](https://developers.google.com/speed/libraries)<html lang="en">
