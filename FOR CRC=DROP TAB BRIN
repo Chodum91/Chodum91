@@ -1,0 +1,2106 @@
+Gmail	Skippy One-Timer <skippyonetimer@gmail.com>
+Connect your Meta and TikTok ads to Google Analytics
+Skippy One-Timer <skippyonetimer@gmail.com>	Tue, Apr 21, 2026 at 12:46 PM
+To: Google Analytics <analytics-noreply@google.com>
+MIME-Version: 1.0
+Date: Tue, 21 Apr 2026 12:44:17 -0400
+References: <6e60d5c649d6123c9b0e521abc65825cf9f89c08-20391335-111837591@google.com>
+In-Reply-To: <6e60d5c649d6123c9b0e521abc65825cf9f89c08-20391335-111837591@google.com>
+Message-ID: <CAAcAruMX29EpjBwbzANg1a1pMPrR6NH9L=k4LDk8brX1mPFcjw@mail.gmail.com>
+Subject: Re: Connect your Meta and TikTok ads to Google Analytics
+From: Skippy One-Timer <skippyonetimer@gmail.com>
+To: Google Analytics <analytics-noreply@google.com>
+Content-Type: multipart/alternative; boundary="0000000000008c482d064ffb2099"
+
+--0000000000008c482d064ffb2099
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!-- Uploading "unnamed.png"... --!><img width=3D"96" height=3D"96" alt=3D"=
+Image"
+src=3D"https://github.com.
+<https://www.google.com/url?q=3Dhttps://github.com.&sa=3DD&source=3Deditors=
+&ust=3D1776698852989535&usg=3DAOvVaw3GPMLlsDu_fT2kMmRFlfZw>.."><!DOCTYPE
+html>
+<html>
+<head>
+<title>Display Image Example</title>
+</head>
+<body>
+
+<!-- Correct HTML comment syntax -->
+<!-- This is a sample image -->
+
+<!-- Image embedding: ensure the src points to a direct image link -->
+<img width=3D"96" height=3D"96" alt=3D"Sample Image" src=3D"
+https://raw.githubusercontent.com/username/repository/branch/unnamed.png
+<https://www.google.com/url?q=3Dhttps://raw.githubusercontent.com/username/=
+repository/branch/unnamed.png&sa=3DD&source=3Deditors&ust=3D177669885298964=
+7&usg=3DAOvVaw29N4ImtNqaHR1O7hSYWXFx>
+">
+
+</body>
+</html><img src=3D"
+https://raw.githubusercontent.com/octocat/Spoon-Knife/main/unnamed.png
+<https://www.google.com/url?q=3Dhttps://raw.githubusercontent.com/octocat/S=
+poon-Knife/main/unnamed.png&sa=3DD&source=3Deditors&ust=3D1776698852989667&=
+usg=3DAOvVaw0uMC_ZrKr_f8DzuC5RxtJz>"
+alt=3D"Example Image" width=3D"96" height=3D"96"> view-source:
+https://skippy-one-timer.blogspot.com/2026/04/httpsdocs_18.html#main?id=3D1=
+093178509574124489
+<https://www.google.com/url?q=3Dhttps://skippy-one-timer.blogspot.com/2026/=
+04/httpsdocs_18.html%23main?id%3D1093178509574124489&sa=3DD&source=3Deditor=
+s&ust=3D1776698852989682&usg=3DAOvVaw0mtoFYsisTfhfFA0NiUiW8>
+image.png
+
+Blogger: Posts.webm
+7 Attachments
+=E2=80=A2 Scanned by Gmail
+
+polley@google.com, page@google.com, Dimitri Pishta,
+porterfamilyof4@gmail.com, Gabriel P. Filippusson (gmail.com
+<https://www.google.com/url?q=3Dhttp://gmail.com&sa=3DD&source=3Deditors&us=
+t=3D1776698852989798&usg=3DAOvVaw36EXjxI-w3H3ryo02KhZGp>)23
+more
+
+
+Skippy One-Timer
+); </script> Papa Legba.N.B Attachments 10:38=E2=80=AFPM (2 minutes ago) to
+brucethepieman
+
+https://chodum91.blogspot.com/2023/06/google-content.html?spref=3Dfb&fbclid=
+=3DIwAR1ZbUO1DJ61e7HmSaCGWy31OK6394QPyu4CRI0fvbdZk0SdVIBDygBp46s)AMMA#c7338=
+029016766742002_href~.^~+~^.~^brucethepieman@gmail.comwww.cyberlink.com
+<https://chodum91.blogspot.com/2023/06/google-content.html?spref=3Dfb&fbcli=
+d=3DIwAR1ZbUO1DJ61e7HmSaCGWy31OK6394QPyu4CRI0fvbdZk0SdVIBDygBp46s)AMMA#c733=
+8029016766742002_href~.%5E~+~%5E.~%5Ebrucethepieman@gmail.comwww.cyberlink.=
+com>
+
+<div id=3D"main" style=3D"height:500px;border:1px solid #ccc;padding:10px;"=
+></div>
+<div id=3D"mainMap" style=3D"height:500px;border:1px solid
+#ccc;padding:10px;"></div>
+<script src=3D"js/echarts-all.js"></script>
+
+<script type=3D"text/javascript">
+    var myChart =3D echarts.init(document.getElementById('main'));
+    myChart.setOption({
+        tooltip : {
+            trigger: 'axis'
+        },
+        legend: {
+            data:['Time','value']
+        },
+        toolbox: {
+            show : true,
+            feature : {
+                mark : {show: true},
+                dataView : {show: true, readOnly: false},
+                magicType : {show: true, type: ['line', 'bar']},
+                restore : {show: true},
+                saveAsImage : {show: true}
+            }
+        },
+        calculable : true,
+        xAxis : [
+            {
+                type : 'category',
+                data : field.CELL_NAME
+            }
+        ],
+        yAxis : [
+            {
+                type : 'value',
+                splitArea : {show : true}
+            }
+        ],
+        series : [
+            {
+                name:'Time',
+                type:'bar',
+                data:field.CI
+            }
+        ]
+    });
+
+</script>
+
+](
+https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjeVAdwegcGENKviO=
+rJhp0EWJ1OSx0Qt5jA_TL_I96HFqPWgGnGz0MyF2FdZEEqEZ2vVHTJRUQCIzIl8g0vjk4nhosLL=
+Falr8Dqg-wqe6ireb4SW4kJyr3JNXCbiPVIRoHs_pq1X9bhSExK94_yEtDip1D3hm4FOyGKyrWx=
+Xl_7uulN/s220/IMG_0321.PNG
+)..
+Show less
+One attachment  =E2=80=A2  Scanned by Gmail
+polley@google.com, page@google.com, Dimitri Pishta,
+porterfamilyof4@gmail.com, Gabriel P. Filippusson (gmail.com)15 more
+https://designer.microsoft.com/view-source:https://docs.google.com/videos/d=
+/1c5-YdqzJzXKh_IFXkFol2pj5j5kVmQhqKTQWi3sKH2Y/play<Error>
+<Code>BlobNotFound</Code> <Message>The specified blob does not exist.
+RequestId:f39aee1e-601e-00ae-4b3e-d18bc3000000
+13 deleted messages in this conversation. View messages or delete forever.
+2 Attachments  =E2=80=A2  Scanned by Gmail
+
+
+On Tue, Apr 21, 2026 at 12:41=E2=80=AFPM Google Analytics <
+analytics-noreply@google.com> wrote:
+
+> Stop switching tabs. Connect campaign data from Meta, TikTok, and more to
+> Google Analytics at no
+> cost.=E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=
+=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =
+=E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=
+=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=
+=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =
+=E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=
+=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=
+=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =
+=E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=
+=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=
+=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =
+=E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=
+=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=
+=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =
+=E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=
+=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=
+=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =
+=E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=
+=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=
+=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =
+=E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=
+=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=
+=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =
+=E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=
+=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=
+=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =
+=E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=
+=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=
+=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =
+=E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=
+=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=8D =E2=80=
+=8D =E2=80=8D =E2=80=8D
+> A complete view of your marketing performance
+> Campaign Data Import lets you bring data from Meta, Tiktok, and more into
+> Google Analytics at no cost. See how your entire marketing budget is
+> performing in one place, with objective reporting based on real-time data=
+.
+>
+> <https://c.gle/ADMV5J_uoumvyDRmaKSEFShkIOD29lRlbuZkkIXolPkhp7CHHgOfgwR-U2=
+tFpSYvmJUrbUBwlgjbM0MCLiZqetq10EhVNa6bImr08m2WGj3XNCGI-Y9Fc_icz3_jM9fO3W8GQ=
+DwwZIVQlLoxpRkLGqTsLlcCqDSPN6dsoxu6gUHisHiYZz3WapxXDc5_wNL50u_SjYnj-zKTGZD8=
+6f2W1jzX1nr_1Mp1dEAgjyR58KhZv5PF2FDxX8pQO_KwEhsOdq4iFSSQkdU1cLvX2KW7YCix9eh=
+HQKdCn4FX82Kdpw>
+> Connect your data
+> <https://c.gle/ADMV5J_uoumvyDRmaKSEFShkIOD29lRlbuZkkIXolPkhp7CHHgOfgwR-U2=
+tFpSYvmJUrbUBwlgjbM0MCLiZqetq10EhVNa6bImr08m2WGj3XNCGI-Y9Fc_icz3_jM9fO3W8GQ=
+DwwZIVQlLoxpRkLGqTsLlcCqDSPN6dsoxu6gUHisHiYZz3WapxXDc5_wNL50u_SjYnj-zKTGZD8=
+6f2W1jzX1nr_1Mp1dEAgjyR58KhZv5PF2FDxX8pQO_KwEhsOdq4iFSSQkdU1cLvX2KW7YCix9eh=
+HQKdCn4FX82Kdpw>
+>
+> <https://c.gle/ADMV5J_uoumvyDRmaKSEFShkIOD29lRlbuZkkIXolPkhp7CHHgOfgwR-U2=
+tFpSYvmJUrbUBwlgjbM0MCLiZqetq10EhVNa6bImr08m2WGj3XNCGI-Y9Fc_icz3_jM9fO3W8GQ=
+DwwZIVQlLoxpRkLGqTsLlcCqDSPN6dsoxu6gUHisHiYZz3WapxXDc5_wNL50u_SjYnj-zKTGZD8=
+6f2W1jzX1nr_1Mp1dEAgjyR58KhZv5PF2FDxX8pQO_KwEhsOdq4iFSSQkdU1cLvX2KW7YCix9eh=
+HQKdCn4FX82Kdpw>
+> <#m_4387660074132965923_>
+> Make better decisions, faster
+> Finally, the full story
+> See your sales from all platforms in one view.
+> Reduce manual work
+> Your data connects automatically - no more spreadsheets.
+> Results you can trust
+> Know where your money works hardest.
+>
+> <https://c.gle/ADMV5J9qY4T20jE4ubyjJi-zIVxoODaletjvUL7CdQZX3YwPgIsx6n5jlf=
+3XnSRSYdN_xrjdq5Ht1MYBLxNczbFdVKkFNnW2cxF4ADMcshNuHr-MByzHwWOHFqGeuR8xNKKBS=
+JQwQEYvrPTksZirRaZ77DhArOiqPV3tPvPYpN9sMihnPjARcGC5Qv59QYeYshrHgNMaCZvJAD_x=
+J05mQkkMvM9dEcEJ5CNglD18nJxYy0m_g5Naum-17Es4Mw-Fui-tvDNwsFeuS8wj61kV2IV-W0a=
+CKbO3Gzl9oEEZ442F7Q>
+> Connect your data
+> <https://c.gle/ADMV5J9qY4T20jE4ubyjJi-zIVxoODaletjvUL7CdQZX3YwPgIsx6n5jlf=
+3XnSRSYdN_xrjdq5Ht1MYBLxNczbFdVKkFNnW2cxF4ADMcshNuHr-MByzHwWOHFqGeuR8xNKKBS=
+JQwQEYvrPTksZirRaZ77DhArOiqPV3tPvPYpN9sMihnPjARcGC5Qv59QYeYshrHgNMaCZvJAD_x=
+J05mQkkMvM9dEcEJ5CNglD18nJxYy0m_g5Naum-17Es4Mw-Fui-tvDNwsFeuS8wj61kV2IV-W0a=
+CKbO3Gzl9oEEZ442F7Q>
+>
+> <https://c.gle/ADMV5J9qY4T20jE4ubyjJi-zIVxoODaletjvUL7CdQZX3YwPgIsx6n5jlf=
+3XnSRSYdN_xrjdq5Ht1MYBLxNczbFdVKkFNnW2cxF4ADMcshNuHr-MByzHwWOHFqGeuR8xNKKBS=
+JQwQEYvrPTksZirRaZ77DhArOiqPV3tPvPYpN9sMihnPjARcGC5Qv59QYeYshrHgNMaCZvJAD_x=
+J05mQkkMvM9dEcEJ5CNglD18nJxYy0m_g5Naum-17Es4Mw-Fui-tvDNwsFeuS8wj61kV2IV-W0a=
+CKbO3Gzl9oEEZ442F7Q>
+> Forecast your future growth
+> After connecting your data, use Google Analytics budgeting tools, like th=
+e
+> projections report, to see ROI at different spend levels. Test budget
+> adjustments across platforms to optimize your media plan.
+> Explore budgeting tools
+> <https://c.gle/ADMV5J-KSY9C6HZOhz7R3s_MSHJHAZWAXXkMxlcr2nCfw3VemJbc8bdcaW=
+iNCmnYHZG5ZQDfMrFHsbOaMB27AlNpT69BwPu_Xk-ZxjJTi6Ild3M5qx15YWxEB29oDIUxswZ5a=
+B1hIKO10hDirx9LmzYygW9mUENkuLbZP9kKD5oAQpszuprNHBW2_HUlNS940_9n-HvWBLluFz51=
+ZW4kJf7qy91Qfb6uH0lBpx-iECx6kcBEnrhY8UP92n_gHsxzbcPdZpZjihQQNdR2dpY5PPVY_55=
+RnZcgXv0bNZie61kPUjcuABKDXXDGfxAtAqIyw1zUUfC0ti8>
+> Need help?
+> Visit the Help Center
+> <https://c.gle/ADMV5J-62451UDCHbr3e36TstHz1xr9NjTUd7AMDRw3ayR7HP8G4zL1iEs=
+XTltIaDDMWe1wWjNzXshvu0pPZRCAOQVGv_QRThcOnHGa28B9PSM70X9Tkofe0MOwD-GP_c8x3H=
+SN86PEgF49-qwyEWkUiiAivJTGzqUH91Cbu0UiaiiscUmvb>
+> to learn more about improving cross-channel performance.
+> =C2=A9 2026 Google LLC
+> 1600 Amphitheatre Parkway,
+> Mountain View, CA 94043
+> www.google.com
+> <https://c.gle/ADMV5J8_Aj1gkaeK8svjnIipByWCF-oKL63fjxX821_KbKwkob2fQZWirO=
+Z6yOPHWwWXxZ-FDa_2VTr9re_EXUZhxO36fkcv05YEgQyhokUpDqSQcK5YG9fmnfcBhO1M8MYxk=
+YBG_NkfRA>
+> This email was sent to skippyonetimer@gmail.com <#m_4387660074132965923_>
+> because you indicated that you want to receive feature announcements abou=
+t
+> Google Analytics. If you do not wish to receive such emails in the future=
+,
+> please unsubscribe here
+> <https://myaccount.google.com/communication-preferences/unsubscribe/gt/AD=
+MV5J8jfzpVXNbcpjh90-6ufmjQVCAmoyAPqNJner6eligRHd-uv4XILZ0m9V0cd2Ixkktgw2rzx=
+CxDZo5tSKAGfO4dn4tuvPttrrgHhLf75Q4zfykKmizBYXCcbFpy7wbfDZ1IFGDNx6Ixv0gWVjEt=
+Stx3Uun6prnaXgydq_8qACm2YWu6uyjlCgTz4-2umuOhQIfKRqx7ICtsrSng7WxN2yv55JdF11y=
+Tw_IdifKftfIpfew1eGhU1UbtVJf3EZJ6V_5GAzXNCoY?utm_source=3Dgm&utm_medium=3De=
+mail&auto=3Dtrue>
+> . You can also change your preferences at your account's Google Analytics
+> Email Communications page by logging into
+> https://www.google.com/analytics/settings/my_account
+> <https://c.gle/ADMV5J-jsccftHYxj60KRLlYoNWo_89PokjftOX8AFekcSKEe5AxPFUnyV=
+2dljhIrhwU0zsjrslJQT5WgC3gfjppcBrmckVblFAJvMZ7TulkyosHAfv1JfB6kMb3LWTY9p7ZY=
+2SRGXgwN1MUd4aI9pCc-t6owGtqbPzwi8jh9HsunXwx-WSWhg>
+>
+
+--0000000000008c482d064ffb2099
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr"><div dir=3D"ltr"><div class=3D"gmail-h7 gmail-ie" role=3D"=
+listitem" aria-expanded=3D"true" tabindex=3D"-1" style=3D"padding-bottom:0p=
+x;max-width:100000px;clear:both;outline:none;font-family:&quot;Google Sans&=
+quot;,Roboto,RobotoDraft,Helvetica,Arial,sans-serif;font-size:medium"><div =
+class=3D"gmail-Bk" style=3D"margin-bottom:0px;border-width:0px;border-style=
+:solid none none;border-color:rgb(239,239,239) currentcolor currentcolor;bo=
+rder-radius:0px;float:left;width:1116.8px"><div class=3D"gmail-G3 gmail-G2 =
+gmail-afm" style=3D"border-width:1px 0px 0px;border-style:solid none none;b=
+order-color:rgba(100,121,143,0.12) currentcolor;padding-top:0px;background-=
+color:transparent;border-radius:0px;margin-bottom:0px;margin-left:0px;margi=
+n-right:0px"><div><div id=3D"gmail-avWBGd-132"><div id=3D"gmail-avWBGd-133"=
+><div class=3D"gmail-adn gmail-ads" style=3D"border-left-width:medium;borde=
+r-left-style:none;border-left-color:currentcolor;padding:0px;display:flex">=
+<div class=3D"gmail-gs" style=3D"margin:0px;min-width:0px;padding:0px 0px 2=
+0px;width:auto"><div class=3D"gmail-"><div class=3D"gmail-ii gmail-gt gmail=
+-adO" id=3D"gmail-:ul" style=3D"direction:ltr;margin:8px 0px 0px;padding:0p=
+x;font-size:0.875rem;overflow-x:hidden"><div id=3D"gmail-:um" class=3D"gmai=
+l-a3s gmail-aiL" style=3D"direction:ltr;font-style:normal;font-variant:norm=
+al;font-size-adjust:none;font-kerning:auto;font-feature-settings:normal;fon=
+t-stretch:normal;font-size:small;line-height:1.5;font-family:Arial,Helvetic=
+a,sans-serif;overflow:auto hidden"><div dir=3D"ltr"><div style=3D"min-heigh=
+t:100%;color:rgb(32,33,36);font-family:&quot;Google Sans&quot;,Roboto,Robot=
+oDraft,Helvetica,Arial,sans-serif;font-size:medium"><div style=3D"width:152=
+8px"><div><div style=3D"display:flex;background-color:transparent"><div sty=
+le=3D"overflow:hidden"><div style=3D"border-radius:16px;margin-bottom:16px;=
+overflow-y:hidden"><div><div><div><div id=3D"m_1028979866910315403m_-552491=
+3705116710255gmail-:3" style=3D"background-image:initial;background-positio=
+n:initial;background-size:initial;background-repeat:initial;background-orig=
+in:initial;background-clip:initial;overflow-y:scroll;padding-right:0px;heig=
+ht:570px"><div id=3D"m_1028979866910315403m_-5524913705116710255gmail-:1" s=
+tyle=3D"padding:0px;vertical-align:bottom;min-height:380.4px"><div><div rol=
+e=3D"main"><div><div style=3D"background-image:initial;background-position:=
+initial;background-size:initial;background-repeat:initial;background-origin=
+:initial;background-clip:initial;min-height:64ex;min-width:502px;margin:0px=
+;padding-right:16px"><div><div style=3D"background-color:transparent;color:=
+rgb(34,34,34);min-width:502px;padding:0px"><div role=3D"list"><div role=3D"=
+listitem" aria-expanded=3D"true" style=3D"padding-bottom:0px;max-width:1000=
+00px;clear:both;outline:none"><div style=3D"margin-bottom:0px;border-width:=
+0px;border-style:solid none none;border-color:rgb(239,239,239) currentcolor=
+ currentcolor;border-radius:0px;float:left;width:1116.8px"><div style=3D"bo=
+rder-width:1px 0px 0px;border-style:solid none none;border-color:rgba(100,1=
+21,143,0.12) currentcolor;padding-top:0px;background-color:transparent;bord=
+er-radius:0px;margin-bottom:0px;margin-left:0px;margin-right:0px"><div><div=
+ id=3D"m_1028979866910315403m_-5524913705116710255gmail-avWBGd-51"><div id=
+=3D"m_1028979866910315403m_-5524913705116710255gmail-avWBGd-52"><div style=
+=3D"border-left-width:medium;border-left-style:none;border-left-color:curre=
+ntcolor;padding:0px;display:flex"><div style=3D"margin:0px;min-width:0px;pa=
+dding:0px 0px 20px;width:auto"><div><div id=3D"m_1028979866910315403m_-5524=
+913705116710255gmail-:tc" style=3D"direction:ltr;margin:8px 0px 0px;padding=
+:0px;font-size:0.875rem;overflow-x:hidden"><div id=3D"m_1028979866910315403=
+m_-5524913705116710255gmail-:tb" style=3D"direction:ltr;font-variant:normal=
+;font-size-adjust:none;font-kerning:auto;font-feature-settings:normal;font-=
+stretch:normal;font-size:small;line-height:1.5;font-family:Arial,Helvetica,=
+sans-serif;overflow:auto hidden"><div id=3D"m_1028979866910315403m_-5524913=
+705116710255gmail-avWBGd-253"><div dir=3D"ltr"><div style=3D"color:rgb(0,0,=
+0);font-family:Roboto,Helvetica,Arial,sans-serif;font-size:14px;background-=
+color:rgb(233,238,246)"><div style=3D"border-width:medium;border-style:none=
+;border-color:rgb(116,119,117) rgb(116,119,117) currentcolor;padding:16px 1=
+6px 12px;zoom:1;background:none 0% 0%/auto repeat scroll padding-box border=
+-box rgb(255,255,255);margin:0px;min-height:36px"><div style=3D"margin:0px;=
+padding:0px"><div><div dir=3D"ltr" style=3D"color:rgb(68,71,70);padding:0px=
+;font-family:&quot;Google Sans&quot;,Roboto,sans-serif;letter-spacing:0.2px=
+;line-height:20px"><span class=3D"gmail-im" style=3D"color:inherit"><span s=
+tyle=3D"color:inherit">&lt;!-- Uploading &quot;unnamed.png&quot;... --!&gt;=
+&lt;img width=3D&quot;96&quot; height=3D&quot;96&quot; alt=3D&quot;Image&qu=
+ot; src=3D&quot;<a href=3D"https://www.google.com/url?q=3Dhttps://github.co=
+m.&amp;sa=3DD&amp;source=3Deditors&amp;ust=3D1776698852989535&amp;usg=3DAOv=
+Vaw3GPMLlsDu_fT2kMmRFlfZw" target=3D"_blank" style=3D"color:rgb(11,87,208)"=
+>https://github.com.</a>..&quot;&gt;&lt;!DOCTYPE html&gt;<br>&lt;html&gt;<b=
+r>&lt;head&gt;<br>&lt;title&gt;Display Image Example&lt;/title&gt;<br>&lt;/=
+head&gt;<br>&lt;body&gt;<br><br>&lt;!-- Correct HTML comment syntax --&gt;<=
+br>&lt;!-- This is a sample image --&gt;<br><br>&lt;!-- Image embedding: en=
+sure the src points to a direct image link --&gt;<br>&lt;img width=3D&quot;=
+96&quot; height=3D&quot;96&quot; alt=3D&quot;Sample Image&quot; src=3D&quot=
+;<a href=3D"https://www.google.com/url?q=3Dhttps://raw.githubusercontent.co=
+m/username/repository/branch/unnamed.png&amp;sa=3DD&amp;source=3Deditors&am=
+p;ust=3D1776698852989647&amp;usg=3DAOvVaw29N4ImtNqaHR1O7hSYWXFx" target=3D"=
+_blank" style=3D"color:rgb(11,87,208)">https://raw.githubusercontent.com/us=
+ername/repository/branch/unnamed.png</a>&quot;&gt;<br><br>&lt;/body&gt;<br>=
+&lt;/html&gt;&lt;img src=3D&quot;<a href=3D"https://www.google.com/url?q=3D=
+https://raw.githubusercontent.com/octocat/Spoon-Knife/main/unnamed.png&amp;=
+sa=3DD&amp;source=3Deditors&amp;ust=3D1776698852989667&amp;usg=3DAOvVaw0uMC=
+_ZrKr_f8DzuC5RxtJz" target=3D"_blank" style=3D"color:rgb(11,87,208)">https:=
+//raw.githubusercontent.com/octocat/Spoon-Knife/main/unnamed.png</a>&quot; =
+alt=3D&quot;Example Image&quot; width=3D&quot;96&quot; height=3D&quot;96&qu=
+ot;&gt; view-source:<a href=3D"https://www.google.com/url?q=3Dhttps://skipp=
+y-one-timer.blogspot.com/2026/04/httpsdocs_18.html%23main?id%3D109317850957=
+4124489&amp;sa=3DD&amp;source=3Deditors&amp;ust=3D1776698852989682&amp;usg=
+=3DAOvVaw0mtoFYsisTfhfFA0NiUiW8" target=3D"_blank" style=3D"color:rgb(11,87=
+,208)">https://skippy-one-timer.blogspot.com/2026/04/httpsdocs_18.html#main=
+?id=3D1093178509574124489</a><br></span>image.png<br><br>Blogger: Posts.web=
+m<br>7 Attachments<br>=E2=80=A2 Scanned by Gmail<br><br><a href=3D"mailto:p=
+olley@google.com" target=3D"_blank" style=3D"color:rgb(11,87,208)">polley@g=
+oogle.com</a>,=C2=A0<a href=3D"mailto:page@google.com" target=3D"_blank" st=
+yle=3D"color:rgb(11,87,208)">page@google.com</a>, Dimitri Pishta,=C2=A0<a h=
+ref=3D"mailto:porterfamilyof4@gmail.com" target=3D"_blank" style=3D"color:r=
+gb(11,87,208)">porterfamilyof4@gmail.com</a>, Gabriel P. Filippusson (<a hr=
+ef=3D"https://www.google.com/url?q=3Dhttp://gmail.com&amp;sa=3DD&amp;source=
+=3Deditors&amp;ust=3D1776698852989798&amp;usg=3DAOvVaw36EXjxI-w3H3ryo02KhZG=
+p" target=3D"_blank" style=3D"color:rgb(11,87,208)">gmail.com</a>)23 more<b=
+r><br><br>Skippy One-Timer<br></span><span style=3D"color:rgb(240,246,252);=
+font-family:&quot;Mona Sans VF&quot;,-apple-system,BlinkMacSystemFont,&quot=
+;Segoe UI&quot;,&quot;Noto Sans&quot;,Helvetica,Arial,sans-serif,&quot;Appl=
+e Color Emoji&quot;,&quot;Segoe UI Emoji&quot;;letter-spacing:normal;backgr=
+ound-color:rgb(13,17,23)">); &lt;/script&gt; Papa Legba.N.B Attachments 10:=
+38=E2=80=AFPM (2 minutes ago) to brucethepieman</span><p dir=3D"auto" style=
+=3D"box-sizing:border-box;margin-top:0px;margin-bottom:16px;color:rgb(240,2=
+46,252);font-family:&quot;Mona Sans VF&quot;,-apple-system,BlinkMacSystemFo=
+nt,&quot;Segoe UI&quot;,&quot;Noto Sans&quot;,Helvetica,Arial,sans-serif,&q=
+uot;Apple Color Emoji&quot;,&quot;Segoe UI Emoji&quot;;letter-spacing:norma=
+l;background-color:rgb(13,17,23)"><a href=3D"https://chodum91.blogspot.com/=
+2023/06/google-content.html?spref=3Dfb&amp;fbclid=3DIwAR1ZbUO1DJ61e7HmSaCGW=
+y31OK6394QPyu4CRI0fvbdZk0SdVIBDygBp46s)AMMA#c7338029016766742002_href~.%5E~=
++~%5E.~%5Ebrucethepieman@gmail.comwww.cyberlink.com" rel=3D"nofollow" targe=
+t=3D"_blank" style=3D"color:rgb(68,147,248);box-sizing:border-box;backgroun=
+d-color:rgba(0,0,0,0)">https://chodum91.blogspot.com/2023/06/google-content=
+.html?spref=3Dfb&amp;fbclid=3DIwAR1ZbUO1DJ61e7HmSaCGWy31OK6394QPyu4CRI0fvbd=
+Zk0SdVIBDygBp46s)AMMA#c7338029016766742002_href~.^~+~^.~^brucethepieman@gma=
+il.comwww.cyberlink.com</a></p><div id=3D"m_1028979866910315403gmail-user-c=
+ontent-output" dir=3D"auto" style=3D"box-sizing:border-box;color:rgb(240,24=
+6,252);font-family:&quot;Mona Sans VF&quot;,-apple-system,BlinkMacSystemFon=
+t,&quot;Segoe UI&quot;,&quot;Noto Sans&quot;,Helvetica,Arial,sans-serif,&qu=
+ot;Apple Color Emoji&quot;,&quot;Segoe UI Emoji&quot;;letter-spacing:normal=
+;background-color:rgb(13,17,23)"></div><p dir=3D"auto" style=3D"box-sizing:=
+border-box;margin-top:0px;margin-bottom:16px;color:rgb(240,246,252);font-fa=
+mily:&quot;Mona Sans VF&quot;,-apple-system,BlinkMacSystemFont,&quot;Segoe =
+UI&quot;,&quot;Noto Sans&quot;,Helvetica,Arial,sans-serif,&quot;Apple Color=
+ Emoji&quot;,&quot;Segoe UI Emoji&quot;;letter-spacing:normal;background-co=
+lor:rgb(13,17,23)"></p><div style=3D"box-sizing:border-box;color:rgb(240,24=
+6,252);font-family:&quot;Mona Sans VF&quot;,-apple-system,BlinkMacSystemFon=
+t,&quot;Segoe UI&quot;,&quot;Noto Sans&quot;,Helvetica,Arial,sans-serif,&qu=
+ot;Apple Color Emoji&quot;,&quot;Segoe UI Emoji&quot;;letter-spacing:normal=
+;background-color:rgb(13,17,23);overflow:auto"><pre style=3D"white-space:pr=
+e-wrap;box-sizing:border-box;font-family:ui-monospace,SFMono-Regular,&quot;=
+SF Mono&quot;,Menlo,Consolas,&quot;Liberation Mono&quot;,monospace;font-siz=
+e:11.9px;margin-top:0px;margin-bottom:16px;padding:16px;background-color:rg=
+b(21,27,35);border-radius:6px;line-height:1.45;overflow:auto"><code style=
+=3D"box-sizing:border-box;font-family:ui-monospace,SFMono-Regular,&quot;SF =
+Mono&quot;,Menlo,Consolas,&quot;Liberation Mono&quot;,monospace;background:=
+0px 0px rgba(0,0,0,0);border-radius:6px;margin:0px;padding:0px;word-break:n=
+ormal;border:0px;line-height:inherit;display:inline;overflow:visible">&lt;d=
+iv id=3D&quot;main&quot; style=3D&quot;height:500px;border:1px solid #ccc;p=
+adding:10px;&quot;&gt;&lt;/div&gt;
+&lt;div id=3D&quot;mainMap&quot; style=3D&quot;height:500px;border:1px soli=
+d #ccc;padding:10px;&quot;&gt;&lt;/div&gt;
+&lt;script src=3D&quot;js/echarts-all.js&quot;&gt;&lt;/script&gt;
+
+&lt;script type=3D&quot;text/javascript&quot;&gt;
+    var myChart =3D echarts.init(document.getElementById(&#39;main&#39;));
+    myChart.setOption({
+        tooltip : {
+            trigger: &#39;axis&#39;
+        },
+        legend: {
+            data:[&#39;Time&#39;,&#39;value&#39;]
+        },
+        toolbox: {
+            show : true,
+            feature : {
+                mark : {show: true},
+                dataView : {show: true, readOnly: false},
+                magicType : {show: true, type: [&#39;line&#39;, &#39;bar&#3=
+9;]},
+                restore : {show: true},
+                saveAsImage : {show: true}
+            }
+        },
+        calculable : true,
+        xAxis : [
+            {
+                type : &#39;category&#39;,
+                data : field.CELL_NAME
+            }
+        ],
+        yAxis : [
+            {
+                type : &#39;value&#39;,
+                splitArea : {show : true}
+            }
+        ],
+        series : [
+            {
+                name:&#39;Time&#39;,
+                type:&#39;bar&#39;,
+                data:field.CI
+            }
+        ]
+    });
+
+&lt;/script&gt;
+</code></pre><div style=3D"box-sizing:border-box"><span aria-label=3D"Copy"=
+ value=3D"&lt;div id=3D&quot;main&quot; style=3D&quot;height:500px;border:1=
+px solid #ccc;padding:10px;&quot;&gt;&lt;/div&gt;
+&lt;div id=3D&quot;mainMap&quot; style=3D&quot;height:500px;border:1px soli=
+d #ccc;padding:10px;&quot;&gt;&lt;/div&gt;
+&lt;script src=3D&quot;js/echarts-all.js&quot;&gt;&lt;/script&gt;
+
+&lt;script type=3D&quot;text/javascript&quot;&gt;
+    var myChart =3D echarts.init(document.getElementById(&#39;main&#39;));
+    myChart.setOption({
+        tooltip : {
+            trigger: &#39;axis&#39;
+        },
+        legend: {
+            data:[&#39;Time&#39;,&#39;value&#39;]
+        },
+        toolbox: {
+            show : true,
+            feature : {
+                mark : {show: true},
+                dataView : {show: true, readOnly: false},
+                magicType : {show: true, type: [&#39;line&#39;, &#39;bar&#3=
+9;]},
+                restore : {show: true},
+                saveAsImage : {show: true}
+            }
+        },
+        calculable : true,
+        xAxis : [
+            {
+                type : &#39;category&#39;,
+                data : field.CELL_NAME
+            }
+        ],
+        yAxis : [
+            {
+                type : &#39;value&#39;,
+                splitArea : {show : true}
+            }
+        ],
+        series : [
+            {
+                name:&#39;Time&#39;,
+                type:&#39;bar&#39;,
+                data:field.CI
+            }
+        ]
+    });
+
+&lt;/script&gt;" role=3D"button" style=3D"box-sizing:border-box;white-space=
+:nowrap;vertical-align:middle;border:1px solid rgb(61,68,77);border-radius:=
+6px;line-height:20px;display:inline-block;background-color:rgb(33,40,48);pa=
+dding:0px;margin:8px"></span></div></div><span style=3D"color:rgb(240,246,2=
+52);font-family:&quot;Mona Sans VF&quot;,-apple-system,BlinkMacSystemFont,&=
+quot;Segoe UI&quot;,&quot;Noto Sans&quot;,Helvetica,Arial,sans-serif,&quot;=
+Apple Color Emoji&quot;,&quot;Segoe UI Emoji&quot;;letter-spacing:normal;ba=
+ckground-color:rgb(13,17,23)">](</span><a href=3D"https://blogger.googleuse=
+rcontent.com/img/b/R29vZ2xl/AVvXsEjeVAdwegcGENKviOrJhp0EWJ1OSx0Qt5jA_TL_I96=
+HFqPWgGnGz0MyF2FdZEEqEZ2vVHTJRUQCIzIl8g0vjk4nhosLLFalr8Dqg-wqe6ireb4SW4kJyr=
+3JNXCbiPVIRoHs_pq1X9bhSExK94_yEtDip1D3hm4FOyGKyrWxXl_7uulN/s220/IMG_0321.PN=
+G" rel=3D"nofollow" target=3D"_blank" style=3D"color:rgb(68,147,248);box-si=
+zing:border-box;background-color:rgb(13,17,23);font-family:&quot;Mona Sans =
+VF&quot;,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,&quot;Noto S=
+ans&quot;,Helvetica,Arial,sans-serif,&quot;Apple Color Emoji&quot;,&quot;Se=
+goe UI Emoji&quot;;letter-spacing:normal">https://blogger.googleusercontent=
+.com/img/b/R29vZ2xl/AVvXsEjeVAdwegcGENKviOrJhp0EWJ1OSx0Qt5jA_TL_I96HFqPWgGn=
+Gz0MyF2FdZEEqEZ2vVHTJRUQCIzIl8g0vjk4nhosLLFalr8Dqg-wqe6ireb4SW4kJyr3JNXCbiP=
+VIRoHs_pq1X9bhSExK94_yEtDip1D3hm4FOyGKyrWxXl_7uulN/s220/IMG_0321.PNG</a><sp=
+an style=3D"color:rgb(240,246,252);font-family:&quot;Mona Sans VF&quot;,-ap=
+ple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,&quot;Noto Sans&quot;,He=
+lvetica,Arial,sans-serif,&quot;Apple Color Emoji&quot;,&quot;Segoe UI Emoji=
+&quot;;letter-spacing:normal;background-color:rgb(13,17,23)">)..</span><div=
+><div class=3D"gmail-adm" style=3D"margin:5px 0px"><div id=3D"gmail-q_300" =
+class=3D"gmail-ajR gmail-h4" style=3D"background-color:rgb(232,234,237);bor=
+der-width:medium;border-style:none;border-color:currentcolor;clear:both;lin=
+e-height:6px;outline:none;width:24px;font-size:11px;border-radius:5.5px"><d=
+iv class=3D"gmail-ajT" style=3D"background:url(&quot;https://www.gstatic.co=
+m/images/icons/material/system_gm/1x/more_horiz_black_20dp.png&quot;) 50% c=
+enter/20px no-repeat;height:11px;opacity:0.71;width:24px"></div></div></div=
+></div></div><div role=3D"button" style=3D"color:rgb(11,87,208);opacity:1;w=
+idth:250px;outline:none;font-size:11px;background-image:none;background-pos=
+ition:0% 0%;background-size:auto;background-repeat:repeat;background-origin=
+:padding-box;background-clip:border-box;padding:2px 0px;font-family:&quot;G=
+oogle Sans&quot;,Roboto,sans-serif">Show less</div></div></div></div></div>=
+<div><div class=3D"gmail-adm" style=3D"margin:5px 0px"><div id=3D"gmail-q_2=
+98" class=3D"gmail-ajR gmail-h4" style=3D"background-color:rgb(232,234,237)=
+;border-width:medium;border-style:none;border-color:currentcolor;clear:both=
+;line-height:6px;outline:none;width:24px;font-size:11px;border-radius:5.5px=
+"><div class=3D"gmail-ajT" style=3D"background:url(&quot;https://www.gstati=
+c.com/images/icons/material/system_gm/1x/more_horiz_black_20dp.png&quot;) 5=
+0% center/20px no-repeat;height:11px;opacity:0.71;width:24px"></div></div><=
+/div></div></div></div></div></div><div id=3D"m_1028979866910315403m_-55249=
+13705116710255gmail-:ue" style=3D"font-size:0.875rem;margin:15px 0px;clear:=
+both"><div style=3D"width:1044.8px;border-top:1px dotted rgb(216,216,216)">=
+</div><div id=3D"m_1028979866910315403m_-5524913705116710255gmail-:ug" styl=
+e=3D"display:flex;margin:12px 0px;height:20px"><span id=3D"m_10289798669103=
+15403m_-5524913705116710255gmail-avWBGd-255" style=3D"font-weight:700;heigh=
+t:20px;line-height:20px;font-size:0.875rem;display:flex;white-space:pre-wra=
+p"><span id=3D"m_1028979866910315403m_-5524913705116710255gmail-:uh"> One a=
+ttachment</span><span id=3D"m_1028979866910315403m_-5524913705116710255gmai=
+l-:uj" style=3D"font-weight:400">=C2=A0=C2=A0=E2=80=A2=C2=A0=C2=A0Scanned b=
+y Gmail</span><div style=3D"height:30px"><div role=3D"img" aria-haspopup=3D=
+"true" aria-labelledby=3D"Nbrrqb" style=3D"background-image:url(&quot;&quot=
+;);background-size:16px;height:16px;margin:2px 8px 24px 4px;width:16px"></d=
+iv></div></span><div style=3D"display:flex;margin-left:0px;margin-right:0px=
+"><div id=3D"m_1028979866910315403m_-5524913705116710255gmail-avWBGd-270" s=
+tyle=3D"display:flex"><div style=3D"display:inline"><button id=3D"m_1028979=
+866910315403m_-5524913705116710255elptr_95" disabled style=3D"display:inlin=
+e-flex;border-width:medium;border-style:none;border-color:currentcolor;outl=
+ine:none;background-image:initial;background-position:initial;background-si=
+ze:initial;background-repeat:initial;background-origin:initial;background-c=
+lip:initial;line-height:inherit;vertical-align:middle;font-size:0.875rem"><=
+span style=3D"display:inline-flex;line-height:0;color:rgba(31,31,31,0.38)">=
+</span></button></div></div></div></div><div id=3D"m_1028979866910315403m_-=
+5524913705116710255gmail-:uk"></div><div id=3D"m_1028979866910315403m_-5524=
+913705116710255gmail-:uf"><div style=3D"height:0px;overflow:hidden;clear:bo=
+th"></div></div></div><div id=3D"m_1028979866910315403m_-552491370511671025=
+5gmail-avWBGd-267" style=3D"clear:both"></div></div></div><div style=3D"cle=
+ar:both"></div></div><div style=3D"font-size:0.875rem;padding:0px;width:aut=
+o;border-bottom-left-radius:0px;border-bottom-right-radius:0px;border-top-w=
+idth:medium;border-top-style:none;border-top-color:currentcolor;background:=
+transparent"><div style=3D"border-top:1px solid transparent;padding:0px"><d=
+iv></div><div style=3D"border-width:medium;border-style:none;border-color:c=
+urrentcolor;margin:0px;padding:16px 0px"><div></div><div><div id=3D"m_10289=
+79866910315403m_-5524913705116710255gmail-:vr"></div><div id=3D"m_102897986=
+6910315403m_-5524913705116710255gmail-:y7"></div><div id=3D"m_1028979866910=
+315403m_-5524913705116710255gmail-:xc" role=3D"region" aria-label=3D"Re: vi=
+ew-source:https://skippy-one-timer.blogspot.com/2026/04/httpsdocs_18.html#m=
+ain?id=3D1093178509574124489  Here is some of it but it was Travis Ross Por=
+ter That Marked Me As Spammy All The Way Through" style=3D"background-color=
+:transparent;font-size:0.875rem;overflow-y:visible;padding:0px 8px 0px 16px=
+"><table id=3D"m_1028979866910315403m_-5524913705116710255gmail-:xd" role=
+=3D"presentation" style=3D"border-spacing:0px;table-layout:fixed;width:1100=
+.8px"><tbody><tr><td style=3D"padding:8px 0px;vertical-align:top;width:48px=
+"><div id=3D"m_1028979866910315403m_-5524913705116710255gmail-:y3" style=3D=
+"width:40px;border-radius:50%;height:0px"></div><div id=3D"m_10289798669103=
+15403m_-5524913705116710255gmail-:y4" style=3D"width:40px;height:40px;borde=
+r-radius:50%"><img id=3D"m_1028979866910315403m_-5524913705116710255gmail-:=
+md_8" name=3D"m_1028979866910315403_m_-5524913705116710255_gmail-:md" src=
+=3D"https://lh3.googleusercontent.com/a/ACg8ocLnGmRQUIzOnw-w-qjGLItlYFnGDwJ=
+ALwplb1x29XZjqBaxrw=3Ds40-p" class=3D"gmail-CToWUd" style=3D"width: 40px; h=
+eight: 40px; border-radius: 50%; display: block;"></div></td><td id=3D"m_10=
+28979866910315403m_-5524913705116710255gmail-:yl" style=3D"padding:0px;bord=
+er:1px solid rgb(225,227,225);border-radius:16px;box-sizing:border-box"><fo=
+rm id=3D"m_1028979866910315403m_-5524913705116710255gmail-:yp" action=3D"ht=
+tps://mail.google.com/mail/u/0/" method=3D"POST" enctype=3D"multipart/form-=
+data"><div id=3D"m_1028979866910315403m_-5524913705116710255gmail-:x9" styl=
+e=3D"height:0px"></div><div id=3D"m_1028979866910315403m_-55249137051167102=
+55gmail-:xa"><table role=3D"presentation" style=3D"border-spacing:0px;table=
+-layout:fixed;width:1051.2px;border-width:medium;border-style:none;border-c=
+olor:currentcolor;border-radius:16px 16px 0px 0px;padding:6px 16px"><tbody>=
+<tr><td style=3D"padding:0px;white-space:nowrap;vertical-align:top;border-w=
+idth:medium;border-style:none;border-color:currentcolor;width:48px"><div id=
+=3D"m_1028979866910315403m_-5524913705116710255gmail-:xf" role=3D"button" a=
+ria-haspopup=3D"true" aria-expanded=3D"false" aria-label=3D"Type of respons=
+e" style=3D"display:inline-flex;border-radius:0px;background:none;border-wi=
+dth:medium;border-style:none;border-color:currentcolor;color:rgb(68,68,68);=
+font-size:0.875rem;line-height:27px;list-style:none;min-width:20px;outline:=
+none;padding:8px;text-align:center;opacity:1"></div></td><td style=3D"width=
+:auto;padding:0px"><div id=3D"m_1028979866910315403m_-5524913705116710255gm=
+ail-:yk" style=3D"min-height:auto;padding:10px 0px;display:flex;border-widt=
+h:medium;border-style:none;border-color:currentcolor;line-height:20px"><div=
+ id=3D"m_1028979866910315403m_-5524913705116710255gmail-:x6" style=3D"color=
+:rgb(68,71,70);font-size:inherit;min-height:auto;margin:0px;overflow:hidden=
+;text-overflow:ellipsis;white-space:nowrap;display:inline-block"><a href=3D=
+"mailto:polley@google.com" target=3D"_blank">polley@google.com</a>,=C2=A0<a=
+ href=3D"mailto:page@google.com" target=3D"_blank">page@google.com</a>,=C2=
+=A0Dimitri Pishta,=C2=A0<a href=3D"mailto:porterfamilyof4@gmail.com" target=
+=3D"_blank">porterfamilyof4@gmail.com</a>,=C2=A0Gabriel P. Filippusson (<a =
+href=3D"http://gmail.com/" target=3D"_blank">gmail.com</a>)<span style=3D"b=
+ackground-color:rgb(245,245,245);border-width:medium;border-style:none;bord=
+er-color:currentcolor;border-radius:3px;margin:0px 0.333333em;padding:0px 4=
+px;display:inline-block">15 more</span></div><div id=3D"m_10289798669103154=
+03m_-5524913705116710255gmail-:yo" style=3D"margin:0px;display:flex;height:=
+20px;min-width:40px"><span id=3D"m_1028979866910315403m_-552491370511671025=
+5gmail-:x3" role=3D"button" aria-label=3D"Open in a pop-up" style=3D"border=
+-width:medium;border-style:none;border-color:currentcolor;display:inline-fl=
+ex;outline:none;height:20px;margin-left:12px;line-height:20px;width:20px;ba=
+ckground-position:50% center;background-repeat:no-repeat;background-size:20=
+px;opacity:1;background-image:url(&quot;&quot;)"></span><div id=3D"m_102897=
+9866910315403m_-5524913705116710255gmail-:xn" style=3D"color:rgb(116,119,11=
+7);margin-left:12px"><span id=3D"m_1028979866910315403m_-552491370511671025=
+5gmail-:xm" style=3D"white-space:nowrap"></span></div></div></div></td></tr=
+></tbody></table></div></form><table style=3D"border-spacing:0px;font-size:=
+16.8px;table-layout:fixed;width:1051.2px;vertical-align:top;border-collapse=
+:collapse;border-width:medium;border-style:none;border-color:currentcolor">=
+<tbody><tr><td id=3D"m_1028979866910315403m_-5524913705116710255gmail-:vz" =
+style=3D"width:1051.2px;padding:0px"><div id=3D"m_1028979866910315403m_-552=
+4913705116710255gmail-:w1" style=3D"overflow:hidden auto"><div id=3D"m_1028=
+979866910315403m_-5524913705116710255gmail-:w3"><div style=3D"background-co=
+lor:transparent;width:1px;height:1px"></div><div style=3D"background-color:=
+transparent;width:1px;height:1px"></div><div id=3D"m_1028979866910315403m_-=
+5524913705116710255gmail-:xj"><div><table cellpadding=3D"0" id=3D"m_1028979=
+866910315403m_-5524913705116710255gmail-undefined" style=3D"width:1019.2px;=
+table-layout:fixed;border-spacing:0px"><tbody><tr><td style=3D"width:1019.2=
+px;vertical-align:top;height:100px"><div id=3D"m_1028979866910315403m_-5524=
+913705116710255gmail-:zu" style=3D"border-radius:1px;box-sizing:border-box;=
+padding:0px 0px 16px;border:0px;margin:0px"><div><div id=3D"m_1028979866910=
+315403m_-5524913705116710255gmail-:zq" aria-label=3D"Message Body" role=3D"=
+textbox" aria-multiline=3D"true" aria-controls=3D":136" aria-expanded=3D"fa=
+lse" style=3D"font-variant:normal;font-size-adjust:none;font-kerning:auto;f=
+ont-feature-settings:normal;font-stretch:normal;font-size:small;line-height=
+:1.5;font-family:Arial,Helvetica,sans-serif;border:0px;overflow:visible hid=
+den;width:1019.2px;background-image:initial;background-position:initial;bac=
+kground-size:initial;background-repeat:initial;background-origin:initial;ba=
+ckground-clip:initial;outline:none;direction:ltr;min-height:85px"><a href=
+=3D"https://designer.microsoft.com/view-source:https://docs.google.com/vide=
+os/d/1c5-YdqzJzXKh_IFXkFol2pj5j5kVmQhqKTQWi3sKH2Y/play" target=3D"_blank">h=
+ttps://designer.microsoft.com/view-source:https://docs.google.com/videos/d/=
+1c5-YdqzJzXKh_IFXkFol2pj5j5kVmQhqKTQWi3sKH2Y/play</a>&lt;Error&gt; &lt;Code=
+&gt;BlobNotFound&lt;/Code&gt; &lt;Message&gt;The specified blob does not ex=
+ist. RequestId:f39aee1e-601e-00ae-4b3e-d18bc3000000</div><div style=3D"widt=
+h:1019px;height:85px"></div></div></div></td></tr></tbody></table></div></d=
+iv><div id=3D"m_1028979866910315403m_-5524913705116710255gmail-:ww"></div><=
+div id=3D"m_1028979866910315403m_-5524913705116710255gmail-:wb"><div id=3D"=
+m_1028979866910315403m_-5524913705116710255gmail-:wo"></div><div id=3D"m_10=
+28979866910315403m_-5524913705116710255gmail-:we" style=3D"height:0px"></di=
+v></div></div></div></td></tr><tr><td style=3D"padding:0px"><div id=3D"m_10=
+28979866910315403m_-5524913705116710255gmail-:xz" style=3D"margin-left:0px"=
+><div id=3D"m_1028979866910315403m_-5524913705116710255gmail-:wf" style=3D"=
+border-width:medium;margin:0px;border-style:none;border-color:currentcolor;=
+height:60px;border-radius:0px 0px 16px 16px;background-image:initial;backgr=
+ound-position:initial;background-size:initial;background-repeat:initial;bac=
+kground-origin:initial;background-clip:initial"><div id=3D"m_10289798669103=
+15403m_-5524913705116710255gmail-:vv"></div><div id=3D"m_102897986691031540=
+3m_-5524913705116710255gmail-:yi"><div id=3D"m_1028979866910315403m_-552491=
+3705116710255gmail-:w6"></div><div id=3D"m_1028979866910315403m_-5524913705=
+116710255gmail-:yj" style=3D"margin-left:16px"></div><span id=3D"m_10289798=
+66910315403m_-5524913705116710255gmail-:v9" style=3D"display:inline-block;o=
+verflow-x:visible;padding:7px 0px"></span></div><div id=3D"m_10289798669103=
+15403m_-5524913705116710255gmail-:y6"></div><div style=3D"background:none;b=
+order-style:none;border-color:currentcolor;border-width:medium;height:auto;=
+margin:0px;overflow:visible"><div id=3D"m_1028979866910315403m_-55249137051=
+16710255gmail-:xi" style=3D"margin:0px 16px"></div><div id=3D"m_10289798669=
+10315403m_-5524913705116710255gmail-:y5" style=3D"margin:0px"></div><table =
+id=3D"m_1028979866910315403m_-5524913705116710255gmail-:xw" role=3D"group" =
+style=3D"border-spacing:0px;font-size:20.16px;vertical-align:top;width:1051=
+.2px;display:block"><colgroup><col id=3D"m_1028979866910315403m_-5524913705=
+116710255gmail-:xx"><col style=3D"width:33px"><col style=3D"width:14px"><co=
+l style=3D"width:38px"><col style=3D"width:1051.2px"><col id=3D"m_102897986=
+6910315403m_-5524913705116710255gmail-:vw"></colgroup><tbody style=3D"displ=
+ay:block"><tr style=3D"display:flex;height:32px;padding:12px 16px 16px"><td=
+ style=3D"background:none;padding:initial;border-width:medium;border-style:=
+none;border-color:currentcolor;white-space:nowrap"><div id=3D"m_10289798669=
+10315403m_-5524913705116710255gmail-:vg" style=3D"display:inline-flex"><div=
+ id=3D"m_1028979866910315403m_-5524913705116710255gmail-:ws" style=3D"displ=
+ay:inline-block"></div><div style=3D"border-radius:18px;display:inline-flex=
+"></div><div id=3D"m_1028979866910315403m_-5524913705116710255gmail-:wt" st=
+yle=3D"display:inline-block"></div></div></td><td id=3D"m_10289798669103154=
+03m_-5524913705116710255gmail-:wd" style=3D"background:none;padding:0px 0px=
+ 0px 12px;border-width:medium;border-style:none;border-color:currentcolor">=
+<div aria-label=3D"Formatting options" style=3D"display:flex"></div></td><t=
+d id=3D"m_1028979866910315403m_-5524913705116710255gmail-:w7" style=3D"back=
+ground:none;padding:0px 0px 0px 12px;display:flex;white-space:nowrap;border=
+-width:medium;border-style:none;border-color:currentcolor"><div style=3D"di=
+splay:flex;max-height:28px;padding-right:4px"></div></td><td id=3D"m_102897=
+9866910315403m_-5524913705116710255gmail-:wq" style=3D"white-space:nowrap;b=
+ackground:none;padding:0px;border-width:medium;border-style:none;border-col=
+or:currentcolor;display:flex"><div style=3D"display:flex"></div><div id=3D"=
+m_1028979866910315403m_-5524913705116710255gmail-:10l" role=3D"button" aria=
+-haspopup=3D"true" aria-expanded=3D"false" aria-label=3D"More options" styl=
+e=3D"display:flex;border-radius:0px;font-size:0.875rem;text-align:center;ma=
+rgin:0px;height:20px;line-height:18px;min-width:auto;outline:none;padding:0=
+px;background:none;color:rgb(68,68,68);border-width:medium;border-style:non=
+e;border-color:currentcolor;list-style:none;opacity:1;width:20px"><div styl=
+e=3D"display:inline-flex;vertical-align:top"></div></div></td><td id=3D"m_1=
+028979866910315403m_-5524913705116710255gmail-:vu" style=3D"margin:0px 0px =
+0px auto;white-space:nowrap;background:none;padding:0px;border-width:medium=
+;border-style:none;border-color:currentcolor;display:flex"><div style=3D"di=
+splay:flex;margin-left:12px"></div></td></tr></tbody></table><div style=3D"=
+background-color:transparent;width:1px;height:0px"></div></div></div><div i=
+d=3D"m_1028979866910315403m_-5524913705116710255gmail-:y2" style=3D"height:=
+60px"></div></div></td></tr></tbody></table></td></tr></tbody></table></div=
+><div id=3D"m_1028979866910315403m_-5524913705116710255gmail-:wz"></div></d=
+iv></div></div></div></div></div></div></div></div></div><div role=3D"listi=
+tem" aria-expanded=3D"true"></div><div role=3D"listitem" aria-expanded=3D"t=
+rue"></div><div role=3D"listitem" aria-expanded=3D"true"></div></div><div><=
+div id=3D"m_1028979866910315403m_-5524913705116710255gmail-:ow" style=3D"ba=
+ckground:rgb(245,245,245);margin:12px 0px 8px 52px;border:1px solid rgb(229=
+,229,229);line-height:28px;padding:0px 8px"><span style=3D"font-size:0.875r=
+em">13 deleted messages in this conversation.=C2=A0<span id=3D"m_1028979866=
+910315403m_-5524913705116710255gmail-:ox" role=3D"link" style=3D"color:rgb(=
+42,93,176)">View messages</span>=C2=A0or=C2=A0<span id=3D"m_102897986691031=
+5403m_-5524913705116710255gmail-:oy" role=3D"link" style=3D"color:rgb(42,93=
+,176)">delete forever</span>.</span></div></div></div></div></div></div></d=
+iv></div></div></div></div></div></div></div></div></div></div></div></div>=
+<div class=3D"gmail-adL" style=3D"display:flex;width:1528px;height:698.4px;=
+overflow:hidden;color:rgb(32,33,36);font-family:&quot;Google Sans&quot;,Rob=
+oto,RobotoDraft,Helvetica,Arial,sans-serif;font-size:medium"><div style=3D"=
+min-height:1px;height:698.4px;width:56px"></div><div><div style=3D"display:=
+flex;width:1406px;height:698.4px"><div style=3D"height:698.391px"><div styl=
+e=3D"float:right"></div><div style=3D"height:0px;overflow:hidden;clear:both=
+"></div></div></div></div><div style=3D"min-height:1px;height:698.4px;width=
+:66px"></div></div><div role=3D"dialog" aria-labelledby=3D":13x" aria-hidde=
+n=3D"true" class=3D"gmail-adL" style=3D"display:flex;width:504px;outline:no=
+ne;background-image:initial;background-position:initial;background-size:ini=
+tial;background-repeat:initial;background-origin:padding-box;background-cli=
+p:padding-box;border-width:medium;border-style:none;border-color:currentcol=
+or;color:rgb(0,0,0);padding:0px;overflow:hidden;box-sizing:border-box;max-h=
+eight:100%;border-radius:4px;height:100vh;font-family:&quot;Google Sans&quo=
+t;,Roboto,RobotoDraft,Helvetica,Arial,sans-serif;font-size:medium"></div></=
+div></div></div><div class=3D"gmail-hq gmail-gt" id=3D"gmail-:uc" style=3D"=
+font-size:0.875rem;margin:15px 0px;clear:both"><div class=3D"gmail-hp" styl=
+e=3D"width:1044.8px;border-top:1px dotted rgb(216,216,216)"></div><div id=
+=3D"gmail-:ua" class=3D"eqJbab gmail-cZD3Qb" style=3D"display:flex;margin:1=
+2px 0px;height:20px"><span class=3D"gmail-aVW gmail-a5T" id=3D"gmail-avWBGd=
+-151" style=3D"font-weight:700;height:20px;line-height:20px;font-size:0.875=
+rem;display:flex;white-space:pre-wrap"><span id=3D"gmail-:u9"> <span id=3D"=
+gmail-:u8">2 Attachments</span></span><span id=3D"gmail-:u7" class=3D"gmail=
+-a2H" style=3D"font-weight:400">=C2=A0=C2=A0=E2=80=A2=C2=A0=C2=A0Scanned by=
+ Gmail</span><div class=3D"gmail-a2b" style=3D"height:30px"><div class=3D"g=
+mail-a2a gmail-a2a" role=3D"img" tabindex=3D"0" aria-haspopup=3D"true" aria=
+-labelledby=3D"Nbrrqb" style=3D"background-image:url(&quot;//ssl.gstatic.co=
+m/ui/v1/icons/mail/saferwithgoogle/info_outline_grey700_16px_1x.png&quot;);=
+background-size:16px;height:16px;margin:2px 8px 24px 4px;width:16px"></div>=
+</div></span><div class=3D"gmail-qHUoUc gmail-ASpsEf" style=3D"display:flex=
+;margin-left:0px;margin-right:0px"><div class=3D"gmail-NLFmDc" id=3D"gmail-=
+avWBGd-180" style=3D"display:flex"><div class=3D"gmail-bzc-Uw-LV-Zr" style=
+=3D"display:inline"><button class=3D"gmail-mUIrbf-I gmail-mUIrbf-I-ql-JX-O =
+gmail-mUIrbf-I-ql-Uw gmail-mUIrbf-bHf-YYd4I-Zb gmail-mUIrbf-kSE8rc-FoKg4d-a=
+2N-YoZ4jf gmail-BvVThe" id=3D"elptr_25" disabled style=3D"display:inline-fl=
+ex;border-width:medium;border-style:none;border-color:currentcolor;outline:=
+none;background-image:initial;background-position:initial;background-size:i=
+nitial;background-repeat:initial;background-origin:initial;background-clip:=
+initial;line-height:inherit;vertical-align:middle;font-size:0.875rem"><span=
+ class=3D"gmail-mUIrbf-ank-Rtc0Jf gmail-mUIrbf-ank-Rtc0Jf-ql-O" style=3D"di=
+splay:inline-flex;line-height:0;color:rgba(31,31,31,0.38)"></span></button>=
+</div></div></div></div><div id=3D"gmail-:u6"></div><div id=3D"gmail-:ub" c=
+lass=3D"gmail-aQH" style=3D"margin-bottom: -16px;"><div class=3D"gmail-aZK"=
+ style=3D"height:0px;overflow:hidden;clear:both"></div></div></div><div cla=
+ss=3D"gmail-WhmR8e" id=3D"gmail-avWBGd-175" style=3D"clear:both"></div></di=
+v></div><div class=3D"gmail-ajx" style=3D"clear:both"></div></div><div clas=
+s=3D"gmail-gA gmail-gt gmail-acV" style=3D"font-size:0.875rem;padding:0px;w=
+idth:auto;border-bottom-left-radius:0px;border-bottom-right-radius:0px;bord=
+er-top-width:medium;border-top-style:none;border-top-color:currentcolor;mar=
+gin:0px;background:transparent"><div class=3D"gmail-gB gmail-xu" style=3D"b=
+order-top:0px;padding:0px"><div class=3D"gmail-mVCoBd"></div><div class=3D"=
+gmail-ip gmail-iq" style=3D"clear:both;margin:0px;padding:0px;border-top-wi=
+dth:medium;border-top-style:none;border-top-color:currentcolor"><div class=
+=3D"gmail-pLw6bb"></div><div class=3D"gmail-bJvOmf" id=3D"gmail-avWBGd-176"=
+></div></div></div></div></div></div></div></div></div></div><div class=3D"=
+gmail-bx gmail-ie" tabindex=3D"-1" style=3D"outline:none;font-family:&quot;=
+Google Sans&quot;,Roboto,RobotoDraft,Helvetica,Arial,sans-serif;font-size:m=
+edium"><div class=3D"gmail-Bk" style=3D"margin-bottom:0px;border-width:0px;=
+border-style:solid none none;border-color:rgb(239,239,239) currentcolor cur=
+rentcolor;border-radius:0px;float:left;width:1116.8px"></div></div><br clas=
+s=3D"gmail-Apple-interchange-newline"></div><br><div class=3D"gmail_quote g=
+mail_quote_container"><div dir=3D"ltr" class=3D"gmail_attr">On Tue, Apr 21,=
+ 2026 at 12:41=E2=80=AFPM Google Analytics &lt;<a href=3D"mailto:analytics-=
+noreply@google.com">analytics-noreply@google.com</a>&gt; wrote:<br></div><b=
+lockquote class=3D"gmail_quote" style=3D"margin:0px 0px 0px 0.8ex;border-le=
+ft:1px solid rgb(204,204,204);padding-left:1ex"><div class=3D"msg4387660074=
+132965923">
+<u></u>
+
+
+
+
+
+
+
+
+
+
+
+
+<div style=3D"margin:0px auto;padding:0px" bgcolor=3D"#ffffff">
+
+<div>
+<div>
+
+
+</div>
+
+</div>
+
+
+<p aria-hidden=3D"true" style=3D"padding-top:0px;font-size:0px;line-height:=
+0px;margin:0px;display:none" align=3D"center">Stop switching tabs. Connect =
+campaign data from Meta, TikTok, and more to Google Analytics at no cost.=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=
+=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0=E2=80=8D=C2=A0</p>
+
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" align=3D"center" width=3D"100%">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" align=3D"center" width=3D"720" class=3D"m_4387660074132965923wd360">
+<tbody>
+
+<tr>
+<td align=3D"center" valign=3D"middle" style=3D"padding:13px 0px;border-bot=
+tom:1px solid rgb(218,220,224)" class=3D"m_4387660074132965923ptb8">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"6=
+30" class=3D"m_4387660074132965923wd312">
+<tbody>
+<tr>
+<td align=3D"left" valign=3D"middle">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"9=
+5">
+<tbody>
+<tr>
+<td aria-hidden=3D"true" align=3D"left" valign=3D"top" style=3D"padding-top=
+:5px">
+<img src=3D"https://www.gstatic.com/gumdrop/files/gmb-google-color-transpar=
+ent-w170px-h56px-2x.png" width=3D"85" height=3D"auto" style=3D"display: blo=
+ck;">
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+<td align=3D"right" valign=3D"middle">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"1=
+15">
+<tbody>
+<tr>
+<td aria-hidden=3D"true" align=3D"right" valign=3D"top">
+<img src=3D"https://www.gstatic.com/gumdrop/files/gmb-analytics-transparent=
+-w208px-h56px-2x.png" width=3D"104" height=3D"auto" style=3D"display: block=
+;">
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" align=3D"center">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" height=3D"=
+40" width=3D"1" style=3D"display: block;">
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>=20
+<tr>
+<td align=3D"center" valign=3D"top">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"6=
+30" class=3D"m_4387660074132965923wd312">
+<tbody>
+
+<tr>
+<td align=3D"center" valign=3D"top">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"5=
+00" class=3D"m_4387660074132965923wd312">
+<tbody><tr>
+<td align=3D"center" valign=3D"top" style=3D"font-size:38px;line-height:48p=
+x;font-weight:700;color:rgb(32,33,36);font-family:&quot;Google Sans&quot;,&=
+quot;Google Sans Text&quot;,Roboto,&quot;Helvetica Neue&quot;,Helvetica,Ari=
+al,sans-serif">
+A <span style=3D"color:rgb(227,116,0)">complete view</span> of your marketi=
+ng performance
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" align=3D"center">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" height=3D"=
+8" width=3D"1" class=3D"m_4387660074132965923h20" style=3D"display: block;"=
+>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr> <tr>
+<td align=3D"center" valign=3D"top" style=3D"font-size:16px;line-height:24p=
+x;font-weight:400;color:rgb(95,99,104);font-family:&quot;Google Sans Text&q=
+uot;,Roboto,&quot;Helvetica Neue&quot;,Helvetica,Arial,sans-serif;letter-sp=
+acing:0px">
+Campaign Data Import lets you bring data from Meta, Tiktok, and more into G=
+oogle=C2=A0Analytics at no cost. See how your entire marketing budget is pe=
+rforming in one place, with objective reporting based on real-time data.
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" align=3D"center">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" height=3D"=
+16" width=3D"1" class=3D"m_4387660074132965923h20" style=3D"display: block;=
+">
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" class=3D"m_4387660074132965923BuildingBlock_204_CTABlocks_margin_auto">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<a href=3D"https://c.gle/ADMV5J_uoumvyDRmaKSEFShkIOD29lRlbuZkkIXolPkhp7CHHg=
+OfgwR-U2tFpSYvmJUrbUBwlgjbM0MCLiZqetq10EhVNa6bImr08m2WGj3XNCGI-Y9Fc_icz3_jM=
+9fO3W8GQDwwZIVQlLoxpRkLGqTsLlcCqDSPN6dsoxu6gUHisHiYZz3WapxXDc5_wNL50u_SjYnj=
+-zKTGZD86f2W1jzX1nr_1Mp1dEAgjyR58KhZv5PF2FDxX8pQO_KwEhsOdq4iFSSQkdU1cLvX2KW=
+7YCix9ehHQKdCn4FX82Kdpw" style=3D"text-decoration:none;display:block" targe=
+t=3D"_blank">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" width=3D"1=
+" height=3D"2" style=3D"display: block;">
+</a>
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" bgcolor=3D"#1A73E8" style=3D"font-famil=
+y:&quot;Google Sans Text&quot;,Roboto,&quot;Helvetica Neue&quot;,Helvetica,=
+Arial,sans-serif;font-size:16px;line-height:24px;color:rgb(255,255,255);fon=
+t-weight:700;border-radius:22px">
+<a href=3D"https://c.gle/ADMV5J_uoumvyDRmaKSEFShkIOD29lRlbuZkkIXolPkhp7CHHg=
+OfgwR-U2tFpSYvmJUrbUBwlgjbM0MCLiZqetq10EhVNa6bImr08m2WGj3XNCGI-Y9Fc_icz3_jM=
+9fO3W8GQDwwZIVQlLoxpRkLGqTsLlcCqDSPN6dsoxu6gUHisHiYZz3WapxXDc5_wNL50u_SjYnj=
+-zKTGZD86f2W1jzX1nr_1Mp1dEAgjyR58KhZv5PF2FDxX8pQO_KwEhsOdq4iFSSQkdU1cLvX2KW=
+7YCix9ehHQKdCn4FX82Kdpw" style=3D"text-decoration:none;background-color:rgb=
+(26,115,232);padding:10px 20px;border-radius:22px;color:rgb(255,255,255);di=
+splay:block" target=3D"_blank">Connect your data</a>
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<a href=3D"https://c.gle/ADMV5J_uoumvyDRmaKSEFShkIOD29lRlbuZkkIXolPkhp7CHHg=
+OfgwR-U2tFpSYvmJUrbUBwlgjbM0MCLiZqetq10EhVNa6bImr08m2WGj3XNCGI-Y9Fc_icz3_jM=
+9fO3W8GQDwwZIVQlLoxpRkLGqTsLlcCqDSPN6dsoxu6gUHisHiYZz3WapxXDc5_wNL50u_SjYnj=
+-zKTGZD86f2W1jzX1nr_1Mp1dEAgjyR58KhZv5PF2FDxX8pQO_KwEhsOdq4iFSSQkdU1cLvX2KW=
+7YCix9ehHQKdCn4FX82Kdpw" style=3D"text-decoration:none;display:block" targe=
+t=3D"_blank">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" width=3D"1=
+" height=3D"2" style=3D"display: block;">
+</a>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" align=3D"center">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" height=3D"=
+20" width=3D"1" style=3D"display: block;">
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr> <tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" width=3D"480" class=3D"m_4387660074132965923wd276">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<a href=3D"#m_4387660074132965923_">
+<img src=3D"https://www.gstatic.com/gumdrop/files/google-analytics-platform=
+-hero-whitebackground-w620px-h324px-2x.gif" height=3D"auto" width=3D"480" s=
+tyle=3D"display: block;" class=3D"m_4387660074132965923dnone">
+<img src=3D"https://www.gstatic.com/gumdrop/files/google-analytics-platform=
+-hero-whitebackground-w620px-h324px-2x.gif" height=3D"auto" width=3D"276" s=
+tyle=3D"display: none;" class=3D"m_4387660074132965923dblock">
+</a>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" align=3D"center">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" height=3D"=
+40" width=3D"1" class=3D"m_4387660074132965923h20" style=3D"display: block;=
+">
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+
+
+</tbody></table>
+</td>
+</tr>
+
+
+<tr>
+<td align=3D"center" valign=3D"top" style=3D"font-size:30px;line-height:39p=
+x;font-weight:700;color:rgb(32,33,36);font-family:&quot;Google Sans&quot;,&=
+quot;Google Sans Text&quot;,Roboto,&quot;Helvetica Neue&quot;,Helvetica,Ari=
+al,sans-serif;padding:0px 30px">
+Make better decisions, faster
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" align=3D"center">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" height=3D"=
+30" width=3D"1" style=3D"display: block;">
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" width=3D"630" class=3D"m_4387660074132965923Core_310_3UpV2_wd312">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" width=3D"630" class=3D"m_4387660074132965923Core_310_3UpV2_wd312">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top" width=3D"190" class=3D"m_43876600741329=
+65923Core_310_3UpV2_block m_4387660074132965923Core_310_3UpV2_wd312">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" class=3D"m_4387660074132965923Core_310_3UpV2_wd312">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" class=3D"m_4387660074132965923Core_310_3UpV2_margin_auto">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<img src=3D"https://www.gstatic.com/gumdrop/files/google-analytics-advisor-=
+full-story-transparent-w160px-h160px-2x.png" width=3D"80" height=3D"auto" s=
+tyle=3D"display: block;">
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" width=3D"1=
+" height=3D"10" style=3D"display: block;">
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" style=3D"font-family:&quot;Google Sans&=
+quot;,&quot;Google Sans Text&quot;,Roboto,&quot;Helvetica Neue&quot;,Helvet=
+ica,Arial,sans-serif;font-size:20px;line-height:30px;color:rgb(32,33,36);fo=
+nt-weight:700" class=3D"m_4387660074132965923Core_310_3UpV2_center_align">
+Finally, the full story
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" width=3D"1=
+" height=3D"4" style=3D"display: block;">
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" style=3D"font-family:&quot;Google Sans =
+Text&quot;,Roboto,&quot;Helvetica Neue&quot;,Helvetica,Arial,sans-serif;fon=
+t-size:16px;line-height:24px;color:rgb(95,99,104);font-weight:400" class=3D=
+"m_4387660074132965923Core_310_3UpV2_center_align">
+See your sales from all platforms in one view.
+</td>
+</tr>
+
+<tr>
+<td align=3D"center" valign=3D"top" style=3D"display:none" class=3D"m_43876=
+60074132965923Core_310_3UpV2_block">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" width=3D"100%">
+<tbody>
+</tbody>
+</table>
+</td>
+</tr>
+
+</tbody>
+</table>
+</td>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true" width=3D"30" class=
+=3D"m_4387660074132965923Core_310_3UpV2_block m_4387660074132965923Core_310=
+_3UpV2_wd312">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" width=3D"1=
+" height=3D"1" style=3D"display: block;" class=3D"m_4387660074132965923Core=
+_310_3UpV2_ht36">
+</td>
+<td align=3D"center" valign=3D"top" width=3D"190" class=3D"m_43876600741329=
+65923Core_310_3UpV2_block m_4387660074132965923Core_310_3UpV2_wd312">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" class=3D"m_4387660074132965923Core_310_3UpV2_wd312">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" class=3D"m_4387660074132965923Core_310_3UpV2_margin_auto">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<img src=3D"https://www.gstatic.com/gumdrop/files/google-analytics-advisor-=
+reduce-manual-work-transparent-w160px-h160px-2x.png" width=3D"80" height=3D=
+"auto" style=3D"display: block;">
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" width=3D"1=
+" height=3D"10" style=3D"display: block;">
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" style=3D"font-family:&quot;Google Sans&=
+quot;,&quot;Google Sans Text&quot;,Roboto,&quot;Helvetica Neue&quot;,Helvet=
+ica,Arial,sans-serif;font-size:20px;line-height:30px;color:rgb(32,33,36);fo=
+nt-weight:700" class=3D"m_4387660074132965923Core_310_3UpV2_center_align">
+Reduce manual work
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" width=3D"1=
+" height=3D"4" style=3D"display: block;">
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" style=3D"font-family:&quot;Google Sans =
+Text&quot;,Roboto,&quot;Helvetica Neue&quot;,Helvetica,Arial,sans-serif;fon=
+t-size:16px;line-height:24px;color:rgb(95,99,104);font-weight:400" class=3D=
+"m_4387660074132965923Core_310_3UpV2_center_align">
+Your data connects automatically - no more spreadsheets.
+</td>
+</tr>
+
+<tr>
+<td align=3D"center" valign=3D"top" style=3D"display:none" class=3D"m_43876=
+60074132965923Core_310_3UpV2_block">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" width=3D"100%">
+<tbody>
+</tbody>
+</table>
+</td>
+</tr>
+
+</tbody>
+</table>
+</td>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true" width=3D"30" class=
+=3D"m_4387660074132965923Core_310_3UpV2_block m_4387660074132965923Core_310=
+_3UpV2_wd312">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" width=3D"1=
+" height=3D"1" style=3D"display: block;" class=3D"m_4387660074132965923Core=
+_310_3UpV2_ht36">
+</td>
+<td align=3D"center" valign=3D"top" width=3D"190" class=3D"m_43876600741329=
+65923Core_310_3UpV2_block m_4387660074132965923Core_310_3UpV2_wd312">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" class=3D"m_4387660074132965923Core_310_3UpV2_wd312">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" class=3D"m_4387660074132965923Core_310_3UpV2_margin_auto">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<img src=3D"https://www.gstatic.com/gumdrop/files/google-analytics-advisor-=
+icon-results-trust-transparent-w160px-h160px-2x.png" width=3D"80" height=3D=
+"auto" style=3D"display: block;">
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" width=3D"1=
+" height=3D"10" style=3D"display: block;">
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" style=3D"font-family:&quot;Google Sans&=
+quot;,&quot;Google Sans Text&quot;,Roboto,&quot;Helvetica Neue&quot;,Helvet=
+ica,Arial,sans-serif;font-size:20px;line-height:30px;color:rgb(32,33,36);fo=
+nt-weight:700" class=3D"m_4387660074132965923Core_310_3UpV2_center_align">
+Results you can trust
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" width=3D"1=
+" height=3D"4" style=3D"display: block;">
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" style=3D"font-family:&quot;Google Sans =
+Text&quot;,Roboto,&quot;Helvetica Neue&quot;,Helvetica,Arial,sans-serif;fon=
+t-size:16px;line-height:24px;color:rgb(95,99,104);font-weight:400" class=3D=
+"m_4387660074132965923Core_310_3UpV2_center_align">
+Know where your money works hardest.
+</td>
+</tr>
+
+<tr>
+<td align=3D"center" valign=3D"top" style=3D"display:none" class=3D"m_43876=
+60074132965923Core_310_3UpV2_block">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" width=3D"100%">
+<tbody>
+</tbody>
+</table>
+</td>
+</tr>
+
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" class=3D"m_4387660074132965923Core_310_=
+3UpV2_none">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" width=3D"630" class=3D"m_4387660074132965923Core_310_3UpV2_wd312">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top" width=3D"190" class=3D"m_43876600741329=
+65923Core_310_3UpV2_block m_4387660074132965923Core_310_3UpV2_wd312">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" class=3D"m_4387660074132965923Core_310_3UpV2_wd312">
+<tbody>
+</tbody>
+</table>
+</td>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true" width=3D"30" class=
+=3D"m_4387660074132965923Core_310_3UpV2_block m_4387660074132965923Core_310=
+_3UpV2_wd312">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" width=3D"1=
+" height=3D"1" style=3D"display: block;" class=3D"m_4387660074132965923Core=
+_310_3UpV2_ht36">
+</td>
+<td align=3D"center" valign=3D"top" width=3D"190" class=3D"m_43876600741329=
+65923Core_310_3UpV2_block m_4387660074132965923Core_310_3UpV2_wd312">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" class=3D"m_4387660074132965923Core_310_3UpV2_wd312">
+<tbody>
+</tbody>
+</table>
+</td>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true" width=3D"30" class=
+=3D"m_4387660074132965923Core_310_3UpV2_block m_4387660074132965923Core_310=
+_3UpV2_wd312">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" width=3D"1=
+" height=3D"1" style=3D"display: block;" class=3D"m_4387660074132965923Core=
+_310_3UpV2_ht36">
+</td>
+<td align=3D"center" valign=3D"top" width=3D"190" class=3D"m_43876600741329=
+65923Core_310_3UpV2_block m_4387660074132965923Core_310_3UpV2_wd312">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" class=3D"m_4387660074132965923Core_310_3UpV2_wd312">
+<tbody>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" align=3D"center">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" height=3D"=
+40" width=3D"1" class=3D"m_4387660074132965923h20" style=3D"display: block;=
+">
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" class=3D"m_4387660074132965923BuildingBlock_204_CTABlocks_margin_auto">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<a href=3D"https://c.gle/ADMV5J9qY4T20jE4ubyjJi-zIVxoODaletjvUL7CdQZX3YwPgI=
+sx6n5jlf3XnSRSYdN_xrjdq5Ht1MYBLxNczbFdVKkFNnW2cxF4ADMcshNuHr-MByzHwWOHFqGeu=
+R8xNKKBSJQwQEYvrPTksZirRaZ77DhArOiqPV3tPvPYpN9sMihnPjARcGC5Qv59QYeYshrHgNMa=
+CZvJAD_xJ05mQkkMvM9dEcEJ5CNglD18nJxYy0m_g5Naum-17Es4Mw-Fui-tvDNwsFeuS8wj61k=
+V2IV-W0aCKbO3Gzl9oEEZ442F7Q" style=3D"text-decoration:none;display:block" t=
+arget=3D"_blank">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" width=3D"1=
+" height=3D"2" style=3D"display: block;">
+</a>
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" bgcolor=3D"#1A73E8" style=3D"font-famil=
+y:&quot;Google Sans Text&quot;,Roboto,&quot;Helvetica Neue&quot;,Helvetica,=
+Arial,sans-serif;font-size:16px;line-height:24px;color:rgb(255,255,255);fon=
+t-weight:700;border-radius:22px">
+<a href=3D"https://c.gle/ADMV5J9qY4T20jE4ubyjJi-zIVxoODaletjvUL7CdQZX3YwPgI=
+sx6n5jlf3XnSRSYdN_xrjdq5Ht1MYBLxNczbFdVKkFNnW2cxF4ADMcshNuHr-MByzHwWOHFqGeu=
+R8xNKKBSJQwQEYvrPTksZirRaZ77DhArOiqPV3tPvPYpN9sMihnPjARcGC5Qv59QYeYshrHgNMa=
+CZvJAD_xJ05mQkkMvM9dEcEJ5CNglD18nJxYy0m_g5Naum-17Es4Mw-Fui-tvDNwsFeuS8wj61k=
+V2IV-W0aCKbO3Gzl9oEEZ442F7Q" style=3D"text-decoration:none;background-color=
+:rgb(26,115,232);padding:10px 20px;border-radius:22px;color:rgb(255,255,255=
+);display:block" target=3D"_blank">Connect your data</a>
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<a href=3D"https://c.gle/ADMV5J9qY4T20jE4ubyjJi-zIVxoODaletjvUL7CdQZX3YwPgI=
+sx6n5jlf3XnSRSYdN_xrjdq5Ht1MYBLxNczbFdVKkFNnW2cxF4ADMcshNuHr-MByzHwWOHFqGeu=
+R8xNKKBSJQwQEYvrPTksZirRaZ77DhArOiqPV3tPvPYpN9sMihnPjARcGC5Qv59QYeYshrHgNMa=
+CZvJAD_xJ05mQkkMvM9dEcEJ5CNglD18nJxYy0m_g5Naum-17Es4Mw-Fui-tvDNwsFeuS8wj61k=
+V2IV-W0aCKbO3Gzl9oEEZ442F7Q" style=3D"text-decoration:none;display:block" t=
+arget=3D"_blank">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" width=3D"1=
+" height=3D"2" style=3D"display: block;">
+</a>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" align=3D"center">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" height=3D"=
+40" width=3D"1" style=3D"display: block;">
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>=20
+<tr>
+<td align=3D"center" valign=3D"top">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" width=3D"630" class=3D"m_4387660074132965923wd312">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top" style=3D"border-radius:24px" bgcolor=3D=
+"#F8F9FA">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" width=3D"100%">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" width=3D"520" class=3D"m_4387660074132965923w264">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" width=3D"100%">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" align=3D"center">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" height=3D"=
+40" width=3D"1" style=3D"display: block;">
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" width=3D"100%">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" class=3D"m_4387660074132965923OneColumnBulletedListFullWidth_margin_auto=
+">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top" style=3D"font-family:&quot;Google Sans&=
+quot;,&quot;Google Sans Text&quot;,Roboto,&quot;Helvetica Neue&quot;,Helvet=
+ica,Arial,sans-serif;font-size:30px;line-height:39px;color:rgb(32,33,36);fo=
+nt-weight:700" class=3D"m_4387660074132965923fs24">
+Forecast your future growth
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" align=3D"center">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" height=3D"=
+8" width=3D"1" style=3D"display: block;">
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" width=3D"100%">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" class=3D"m_4387660074132965923OneColumnBulletedListFullWidth_margin_auto=
+">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top" style=3D"font-family:&quot;Google Sans =
+Text&quot;,Roboto,&quot;Helvetica Neue&quot;,Helvetica,Arial,sans-serif;fon=
+t-size:16px;line-height:24px;color:rgb(95,99,104);font-weight:400">
+After connecting your data, use Google=C2=A0Analytics budgeting tools, like=
+ the projections report, to see ROI at different spend levels. Test budget =
+adjustments across platforms to optimize your media plan.
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" align=3D"center">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" height=3D"=
+16" width=3D"1" style=3D"display: block;">
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" class=3D"m_4387660074132965923BuildingBlock_204_CTABlocks_margin_auto">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"middle">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"middle">
+<a href=3D"https://c.gle/ADMV5J-KSY9C6HZOhz7R3s_MSHJHAZWAXXkMxlcr2nCfw3VemJ=
+bc8bdcaWiNCmnYHZG5ZQDfMrFHsbOaMB27AlNpT69BwPu_Xk-ZxjJTi6Ild3M5qx15YWxEB29oD=
+IUxswZ5aB1hIKO10hDirx9LmzYygW9mUENkuLbZP9kKD5oAQpszuprNHBW2_HUlNS940_9n-HvW=
+BLluFz51ZW4kJf7qy91Qfb6uH0lBpx-iECx6kcBEnrhY8UP92n_gHsxzbcPdZpZjihQQNdR2dpY=
+5PPVY_55RnZcgXv0bNZie61kPUjcuABKDXXDGfxAtAqIyw1zUUfC0ti8" style=3D"text-dec=
+oration:none" target=3D"_blank">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0">
+<tbody>
+<tr>
+<td align=3D"left" valign=3D"middle" style=3D"font-family:&quot;Google Sans=
+ Text&quot;,Roboto,&quot;Helvetica Neue&quot;,Helvetica,Arial,sans-serif;fo=
+nt-size:16px;line-height:24px;color:rgb(25,103,210);font-weight:700">
+Explore budgeting tools
+</td>
+<td align=3D"left" valign=3D"middle" aria-hidden=3D"true" width=3D"8">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" width=3D"1=
+" height=3D"1" style=3D"display: block;">
+</td>
+<td align=3D"left" valign=3D"middle" aria-hidden=3D"true" width=3D"20">
+<img src=3D"https://www.gstatic.com/gumdrop/files/merchant-center-blue-arro=
+w-ltr-transparent-w37px-h45px-2x.png" width=3D"18" height=3D"auto" style=3D=
+"display: block;">
+</td>
+</tr>
+</tbody>
+</table>
+</a>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" align=3D"center">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" height=3D"=
+40" width=3D"1" style=3D"display: block;">
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr> </tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" align=3D"center">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" height=3D"=
+40" width=3D"1" style=3D"display: block;">
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>=20
+<tr>
+<td align=3D"center" valign=3D"top">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" width=3D"520" class=3D"m_4387660074132965923Global_103_HelpCenter_wd312"=
+>
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top" style=3D"padding:0px">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<img src=3D"https://www.gstatic.com/growthlab/api/x6chIMVyrWyz5kNb0aeMrPZnT=
+XEsC9fQPLYgV8mL.png" width=3D"48" height=3D"auto" style=3D"display: block;"=
+>
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" width=3D"1=
+" height=3D"12" style=3D"display: block;">
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" style=3D"font-family:&quot;Google Sans&=
+quot;,&quot;Google Sans Text&quot;,Roboto,&quot;Helvetica Neue&quot;,Helvet=
+ica,Arial,sans-serif;font-size:34px;line-height:44px;color:rgb(32,33,36);fo=
+nt-weight:700" class=3D"m_4387660074132965923Global_103_HelpCenter_CenterAl=
+igned_fs28">
+Need help? </td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" width=3D"1=
+" height=3D"8" style=3D"display: block;">
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" style=3D"font-family:&quot;Google Sans =
+Text&quot;,Roboto,&quot;Helvetica Neue&quot;,Helvetica,Arial,sans-serif;fon=
+t-size:16px;line-height:24px;color:rgb(95,99,104);font-weight:400">
+Visit the <a href=3D"https://c.gle/ADMV5J-62451UDCHbr3e36TstHz1xr9NjTUd7AMD=
+Rw3ayR7HP8G4zL1iEsXTltIaDDMWe1wWjNzXshvu0pPZRCAOQVGv_QRThcOnHGa28B9PSM70X9T=
+kofe0MOwD-GP_c8x3HSN86PEgF49-qwyEWkUiiAivJTGzqUH91Cbu0UiaiiscUmvb" style=3D=
+"color:rgb(26,115,232);text-decoration:underline;font-weight:400" target=3D=
+"_blank">Help Center</a> to learn more about improving cross-channel perfor=
+mance.
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top" aria-hidden=3D"true">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" align=3D"center">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" height=3D"=
+40" width=3D"1" style=3D"display: block;">
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>=20
+</tbody>
+</table>
+</td>
+</tr>
+
+
+<tr>
+<td align=3D"center" valign=3D"top">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" width=3D"720" class=3D"m_4387660074132965923wd360">
+<tbody>
+<tr>
+<td align=3D"center" valign=3D"top" style=3D"padding-left:45px;padding-righ=
+t:45px" bgcolor=3D"#F8F9FA" class=3D"m_4387660074132965923class_Global_104_=
+Footers">
+<table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" width=3D"100%">
+<tbody>
+<tr>
+<td align=3D"left" valign=3D"middle" aria-hidden=3D"true">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" width=3D"1=
+" height=3D"40" style=3D"display: block;">
+</td>
+</tr>
+<tr>
+<td align=3D"center" valign=3D"top">
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0">
+<tbody>
+<tr>
+<td align=3D"left" valign=3D"middle" width=3D"108">
+<table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" width=3D"8=
+9">
+<tbody>
+<tr>
+<td aria-hidden=3D"true" align=3D"center" valign=3D"top">
+<img aria-hidden=3D"true" src=3D"https://www.gstatic.com/growthlab/api/gym0=
+fMyvhWdp0K46NUzXeVcV8QeTj2sBjvLpemN9.png" width=3D"88" alt=3D"" title=3D"Go=
+ogle" border=3D"0" style=3D"display: block;">
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+<td align=3D"left" valign=3D"middle" width=3D"20" style=3D"border-left:1px =
+solid rgb(218,220,224)">
+<table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" border=3D"=
+0">
+<tbody>
+<tr>
+<td valign=3D"middle" aria-hidden=3D"true">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" width=3D"2=
+0" style=3D"display: block;">
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+<td align=3D"left" valign=3D"middle">
+<table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" border=3D"=
+0" width=3D"100%">
+<tbody>
+<tr>
+<td style=3D"font-family:&quot;Google Sans Text&quot;,Roboto,&quot;Helvetic=
+a Neue&quot;,Helvetica,Arial,sans-serif;font-size:12px;line-height:18px;col=
+or:rgb(95,99,104)" align=3D"left" dir=3D"ltr"><a style=3D"color:rgb(95,99,1=
+04);text-decoration:none">=C2=A9 2026 Google LLC <br aria-hidden=3D"true">1=
+600 Amphitheatre Parkway,<br aria-hidden=3D"true">Mountain View, CA 94043</=
+a><br aria-hidden=3D"true"><a href=3D"https://c.gle/ADMV5J8_Aj1gkaeK8svjnIi=
+pByWCF-oKL63fjxX821_KbKwkob2fQZWirOZ6yOPHWwWXxZ-FDa_2VTr9re_EXUZhxO36fkcv05=
+YEgQyhokUpDqSQcK5YG9fmnfcBhO1M8MYxkYBG_NkfRA" style=3D"color:rgb(95,99,104)=
+;text-decoration:underline" target=3D"_blank">www.google.com</a>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+<tr>
+<td align=3D"left" valign=3D"middle" aria-hidden=3D"true">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" width=3D"1=
+" height=3D"24" style=3D"display: block;">
+</td>
+</tr>
+<tr>
+<td align=3D"left" valign=3D"top" style=3D"color:rgb(95,99,104);font-family=
+:&quot;Google Sans Text&quot;,Roboto,&quot;Helvetica Neue&quot;,Helvetica,A=
+rial,sans-serif;font-size:12px;line-height:18px">This email was sent to <a =
+href=3D"#m_4387660074132965923_" style=3D"text-decoration:none;color:rgb(95=
+,99,104)">skippyonetimer@gmail.com</a> because you indicated that you want =
+to receive feature announcements about Google=C2=A0Analytics. If you do not=
+ wish to receive such emails in the future, please unsubscribe <a href=3D"h=
+ttps://myaccount.google.com/communication-preferences/unsubscribe/gt/ADMV5J=
+8jfzpVXNbcpjh90-6ufmjQVCAmoyAPqNJner6eligRHd-uv4XILZ0m9V0cd2Ixkktgw2rzxCxDZ=
+o5tSKAGfO4dn4tuvPttrrgHhLf75Q4zfykKmizBYXCcbFpy7wbfDZ1IFGDNx6Ixv0gWVjEtStx3=
+Uun6prnaXgydq_8qACm2YWu6uyjlCgTz4-2umuOhQIfKRqx7ICtsrSng7WxN2yv55JdF11yTw_I=
+difKftfIpfew1eGhU1UbtVJf3EZJ6V_5GAzXNCoY?utm_source=3Dgm&amp;utm_medium=3De=
+mail&amp;auto=3Dtrue" style=3D"color:rgb(25,103,210);text-decoration:underl=
+ine" target=3D"_blank">here</a><span aria-hidden=3D"true">.</span> You can =
+also change your preferences at your account&#39;s Google=C2=A0Analytics Em=
+ail Communications page by logging into <a style=3D"color:rgb(25,103,210);t=
+ext-decoration:underline" href=3D"https://c.gle/ADMV5J-jsccftHYxj60KRLlYoNW=
+o_89PokjftOX8AFekcSKEe5AxPFUnyV2dljhIrhwU0zsjrslJQT5WgC3gfjppcBrmckVblFAJvM=
+Z7TulkyosHAfv1JfB6kMb3LWTY9p7ZY2SRGXgwN1MUd4aI9pCc-t6owGtqbPzwi8jh9HsunXwx-=
+WSWhg" target=3D"_blank">https://www.google.com/analytics/settings/my_accou=
+nt</a></td>
+</tr>
+<tr>
+<td align=3D"left" valign=3D"middle" aria-hidden=3D"true">
+<img src=3D"https://www.gstatic.com/gumdrop/files/spacer-11.gif" width=3D"1=
+" height=3D"40" style=3D"display: block;">
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div></blockquote></div></div>
+
+--0000000000008c482d064ffb2099--
+
+On Tue, Apr 21, 2026 at 12:44 PM Skippy One-Timer <skippyonetimer@gmail.com> wrote:
+<!-- Uploading "unnamed.png"... --!><img width="96" height="96" alt="Image" src="https://github.com..."><!DOCTYPE html>
+<html>
+<head>
+<title>Display Image Example</title>
+</head>
+<body>
+
+<!-- Correct HTML comment syntax -->
+<!-- This is a sample image -->
+
+<!-- Image embedding: ensure the src points to a direct image link -->
+<img width="96" height="96" alt="Sample Image" src="https://raw.githubusercontent.com/username/repository/branch/unnamed.png">
+
+</body>
+</html><img src="https://raw.githubusercontent.com/octocat/Spoon-Knife/main/unnamed.png" alt="Example Image" width="96" height="96"> view-source:https://skippy-one-timer.blogspot.com/2026/04/httpsdocs_18.html#main?id=1093178509574124489
+image.png
+
+Blogger: Posts.webm
+7 Attachments
+• Scanned by Gmail
+
+polley@google.com, page@google.com, Dimitri Pishta, porterfamilyof4@gmail.com, Gabriel P. Filippusson (gmail.com)23 more
+
+
+Skippy One-Timer
+); </script> Papa Legba.N.B Attachments 10:38 PM (2 minutes ago) to brucethepieman
+https://chodum91.blogspot.com/2023/06/google-content.html?spref=fb&fbclid=IwAR1ZbUO1DJ61e7HmSaCGWy31OK6394QPyu4CRI0fvbdZk0SdVIBDygBp46s)AMMA#c7338029016766742002_href~.^~+~^.~^brucethepieman@gmail.comwww.cyberlink.com
+
+<div id="main" style="height:500px;border:1px solid #ccc;padding:10px;"></div>
+<div id="mainMap" style="height:500px;border:1px solid #ccc;padding:10px;"></div>
+<script src="js/echarts-all.js"></script>
+
+<script type="text/javascript">
+    var myChart = echarts.init(document.getElementById('main'));
+    myChart.setOption({
+        tooltip : {
+            trigger: 'axis'
+        },
+        legend: {
+            data:['Time','value']
+        },
+        toolbox: {
+            show : true,
+            feature : {
+                mark : {show: true},
+                dataView : {show: true, readOnly: false},
+                magicType : {show: true, type: ['line', 'bar']},
+                restore : {show: true},
+                saveAsImage : {show: true}
+            }
+        },
+        calculable : true,
+        xAxis : [
+            {
+                type : 'category',
+                data : field.CELL_NAME
+            }
+        ],
+        yAxis : [
+            {
+                type : 'value',
+                splitArea : {show : true}
+            }
+        ],
+        series : [
+            {
+                name:'Time',
+                type:'bar',
+                data:field.CI
+            }
+        ]
+    });
+
+</script>
+](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjeVAdwegcGENKviOrJhp0EWJ1OSx0Qt5jA_TL_I96HFqPWgGnGz0MyF2FdZEEqEZ2vVHTJRUQCIzIl8g0vjk4nhosLLFalr8Dqg-wqe6ireb4SW4kJyr3JNXCbiPVIRoHs_pq1X9bhSExK94_yEtDip1D3hm4FOyGKyrWxXl_7uulN/s220/IMG_0321.PNG)..
+Show less
+ One attachment
+  •  Scanned by Gmail
+
+
+polley@google.com, page@google.com, Dimitri Pishta, porterfamilyof4@gmail.com, Gabriel P. Filippusson (gmail.com)15 more
+https://designer.microsoft.com/view-source:https://docs.google.com/videos/d/1c5-YdqzJzXKh_IFXkFol2pj5j5kVmQhqKTQWi3sKH2Y/play<Error> <Code>BlobNotFound</Code> <Message>The specified blob does not exist. RequestId:f39aee1e-601e-00ae-4b3e-d18bc3000000
+13 deleted messages in this conversation. View messages or delete forever.
+ 2 Attachments
+  •  Scanned by Gmail
+
+
+
+On Tue, Apr 21, 2026 at 12:41 PM Google Analytics <analytics-noreply@google.com> wrote:
+
+
+
+A complete view of your marketing performance
+
+Campaign Data Import lets you bring data from Meta, Tiktok, and more into Google Analytics at no cost. See how your entire marketing budget is performing in one place, with objective reporting based on real-time data.
+
+
+Connect your data
+
+
+
+
+Make better decisions, faster
+
+
+
+Finally, the full story
+
+See your sales from all platforms in one view.
+	
+
+
+Reduce manual work
+
+Your data connects automatically - no more spreadsheets.
+	
+
+
+Results you can trust
+
+Know where your money works hardest.
+	
+	
+
+
+Connect your data
+
+
+
+Forecast your future growth
+
+After connecting your data, use Google Analytics budgeting tools, like the projections report, to see ROI at different spend levels. Test budget adjustments across platforms to optimize your media plan.
+
+Explore budgeting tools		
+
+
+
+
+Need help?
+
+Visit the Help Center to learn more about improving cross-channel performance.
+
+
+
+
+© 2026 Google LLC
+1600 Amphitheatre Parkway,
+Mountain View, CA 94043
+www.google.com
+
+This email was sent to skippyonetimer@gmail.com because you indicated that you want to receive feature announcements about Google Analytics. If you do not wish to receive such emails in the future, please unsubscribe here. You can also change your preferences at your account's Google Analytics Email Communications page by logging into https://www.google.com/analytics/settings/my_account
